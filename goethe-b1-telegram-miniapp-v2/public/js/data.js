@@ -174,16 +174,8 @@ window.EXAM_DATA = {
       schreiben: {
         aufgabe1: {
           title: "Aufgabe 1: E-Mail an einen Freund (Ferien) — ca. 80 Wörter (20 Min.)",
-          prompt: "Sie sind aus den Ferien zurückgekehrt. Schreiben Sie einer Freundin / einem Freund:
-• Wo haben Sie Ihre Ferien verbracht? Warum?
-• Wie haben Sie Ihre Ferien verbracht?
-• Wann passt es ihr/ihm, dass Sie sich treffen?",
-          model: "Lieber Lukas,
-
-ich bin gestern aus meinen Ferien zurückgekommen und möchte dir kurz davon erzählen. Ich war zwei Wochen in den Bergen in Österreich, weil ich die Natur liebe und mich vom Stress erholen wollte. Jeden Tag bin ich gewandert, habe frische Luft genossen und viele Fotos gemacht. Das Wetter war einfach fantastisch! Wann hast du diese Woche Zeit? Wir könnten uns am Freitag um 17 Uhr im Café treffen. Schreib mir bitte bald!
-
-Viele Grüße
-Abdulhamid"
+          prompt: "Sie sind aus den Ferien zurückgekehrt. Schreiben Sie einer Freundin / einem Freund:\n- Wo haben Sie Ihre Ferien verbracht? Warum?\n- Wie haben Sie Ihre Ferien verbracht?\n- Wann passt es ihr/ihm, dass Sie sich treffen?",
+          model: "Lieber Lukas,\n\nich bin gestern aus meinen Ferien zurückgekommen und möchte dir kurz davon erzählen. Ich war zwei Wochen in den Bergen in Österreich, weil ich die Natur liebe und mich vom Stress erholen wollte. Jeden Tag bin ich gewandert, habe frische Luft genossen und viele Fotos gemacht. Das Wetter war einfach fantastisch! Wann hast du diese Woche Zeit? Wir könnten uns am Freitag um 17 Uhr im Café treffen. Schreib mir bitte bald!\n\nViele Grüße\nAbdulhamid"
         },
         aufgabe2: {
           title: "Aufgabe 2: Diskussionsbeitrag „Frauenfußball und Damentennis“ — ca. 80 Wörter (25 Min.)",
@@ -193,12 +185,7 @@ Abdulhamid"
         aufgabe3: {
           title: "Aufgabe 3: E-Mail an einen E-Shop (Umtausch) — ca. 40 Wörter (15 Min.)",
           prompt: "Sie haben eine blaue Jeanshose (Größe 42) bestellt, aber eine schwarze (Größe 44) erhalten. Schreiben Sie an die Firma.",
-          model: "Sehr geehrte Damen und Herren,
-
-letzte Woche habe ich bei Ihnen eine blaue Jeanshose in Größe 42 bestellt. Leider habe ich heute eine schwarze Hose in Größe 44 erhalten. Deshalb möchte ich die Hose umtauschen. Bitte schicken Sie mir die richtige Ware zu.
-
-Mit freundlichen Grüßen
-Abdulhamid Abdurahmonov"
+          model: "Sehr geehrte Damen und Herren,\n\nletzte Woche habe ich bei Ihnen eine blaue Jeanshose in Größe 42 bestellt. Leider habe ich heute eine schwarze Hose in Größe 44 erhalten. Deshalb möchte ich die Hose umtauschen. Bitte schicken Sie mir die richtige Ware zu.\n\nMit freundlichen Grüßen\nAbdulhamid Abdurahmonov"
         }
       },
       sprechen: {
@@ -277,7 +264,7 @@ extraUnits.forEach((u) => {
   base.id = u.id;
   base.title = `Einheit ${u.id}`;
   base.topic = u.topic;
-  base.lesen.teil1.title = `Teil 1: Blog — ${u.topic.split(',')[0]} (Einheit ${u.id})`;
+  base.lesen.teil1.title = `Teil 1: Blog — ${u.topic.split(",")[0]} (Einheit ${u.id})`;
   base.lesen.teil2.title = `Teil 2: Presseartikel — ${u.topic}`;
   base.lesen.teil3.title = `Teil 3: Situationen & Anzeigen (Einheit ${u.id})`;
   base.lesen.teil4.title = `Teil 4: Leserbriefe — Diskussionsthema (Einheit ${u.id})`;
