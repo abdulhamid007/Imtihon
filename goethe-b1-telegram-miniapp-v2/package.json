@@ -1,0 +1,17 @@
+{
+  "name": "goethe-b1-telegram-miniapp",
+  "version": "2.0.0",
+  "description": "Goethe-Zertifikat B1 Online Imtihon & Ravon Gapirish Telegram Bot + Mini App (Modulli Arxitektura)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "grammy": "^1.27.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
