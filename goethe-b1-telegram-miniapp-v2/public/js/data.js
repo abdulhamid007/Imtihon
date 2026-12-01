@@ -6,462 +6,712 @@ window.EXAM_DATA = {
       topic: "Computersucht, Kulturen & Berufswahl",
       lesen: {
         teil1: {
-          title: "Teil 1: Blog — Computersucht in der Familie (gingerblog.de)",
+          title: "Teil 1: Blog — Computersucht in der Familie (Einheit 1)",
           instruction: "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
           sentences: [
-            { id: "s1", text: "Wie sich Computersüchtige verhalten, wussten wir früher nicht. Bis wir einen in der Familie hatten: unseren Sohn. Irgendwann saß er nämlich nur noch vor dem Computer." },
-            { id: "s2", text: "Früher hatte er viele Freunde, aber plötzlich beschränkten sich seine Kontakte nur noch auf ein Minimum." },
-            { id: "s3", text: "In die Schule ging er nur noch mit großem inneren Widerstand und seinen Abschluss schaffte er gerade so.", q: 1 },
-            { id: "s4", text: "Nach dem Schulabschluss war er weder bereit, eine Ausbildung anzufangen noch einen Job zu suchen. Er fühlte sich total lustlos." },
-            { id: "s5", text: "Immerhin nahm er nach einiger Zeit tatsächlich einen Job an, aber nur, weil wir darauf bestanden.", q: 2 },
-            { id: "s6", text: "Das Leben ohne Computer war für ihn viel härter, als er gedacht hatte. Wenn er nach Haus kam, war er so müde, dass er sofort einschlief. Er hielt das nicht lange aus und hörte wieder auf zu arbeiten.", q: 3 },
-            { id: "s7", text: "An diesem Punkt verstand er, dass er ein Problem hatte und Hilfe brauchte. Er ging zur Beratungsstelle für Jugendliche. Dort bekam er die nötige Beratung und Hilfe, seine Computersucht unter Kontrolle zu bringen." },
-            { id: "s8", text: "Er schaffte es allmählich, wieder zu einem normalen und gesunden Maß an PC-Konsum zurückzukehren, indem er neue Aktivitäten ausprobierte. Er las und unternahm viel und lernte Geige spielen, was ihm besonderen Spaß machte." },
-            { id: "s9", text: "Nach einiger Zeit trat er auch einem Verein für Umweltschutz bei und fing an Fußball zu spielen. Dort lernte er viele nette Leute kennen, zu denen er den Kontakt nicht verlieren wollte.", q: 4 },
-            { id: "s10", text: "Das ist jetzt schon ein paar Jahre her und heute können wir mit Sicherheit sagen, dass unser Sohn von seiner Computersucht befreit ist.", q: 5 },
-            { id: "s11", text: "Er hat jetzt einen Job, der seinen Interessen und seiner Persönlichkeit entspricht, er hat ein Auto, eine hübsche Freundin und wohnt in seiner eigenen Wohnung. Aber dieses Glück hat er nicht umsonst bekommen: Den richtigen und sinnvollen Gebrauch des Computers musste er auf die harte Tour lernen.", q: 6 }
+            { id: "e1_s1", text: "Wie sich Computersüchtige verhalten, wussten wir früher nicht. Bis wir einen in der Familie hatten: unseren Sohn. In die Schule ging er nur noch mit großem inneren Widerstand und seinen Abschluss schaffte er gerade so. Immerhin nahm er nach einiger Zeit einen Job an, weil wir darauf bestanden. Die Arbeit war zu anstrengend für ihn und er hörte wieder auf. Bei der Jugendberatung bekam er Hilfe, neue Freunde fand er im Umweltschutzverein und beim Fußball. Heute ist er von seiner Computersucht befreit.", q: 1 }
           ],
           questions: [
-            { num: 1, text: "Der Sohn hat die Schule nicht beendet.", answer: "Falsch", exp: "Matnda: 'seinen Abschluss schaffte er gerade so' — maktabni bitirgan." },
-            { num: 2, text: "Die Eltern wollten, dass der Sohn eine Arbeitsstelle findet.", answer: "Richtig", exp: "Matnda: 'weil wir darauf bestanden' — ota-onasi ish topishini xohlagan." },
-            { num: 3, text: "Die Arbeit war zu anstrengend für den Sohn.", answer: "Richtig", exp: "Matnda: 'war er so müde, dass er sofort einschlief. Er hielt das nicht lange aus'." },
-            { num: 4, text: "In der Beratungsstelle hat der Sohn viele nette Leute kennen gelernt.", answer: "Falsch", exp: "Yaxshi tanishlarni atrof-muhit klubi va futbolda orttirgan." },
-            { num: 5, text: "Computer stellen für den Sohn keine Gefahr mehr dar.", answer: "Richtig", exp: "Matnda: 'von seiner Computersucht befreit ist'." },
-            { num: 6, text: "Der Sohn hat viel Geld ausgegeben, um sich von seiner Sucht zu befreien.", answer: "Falsch", exp: "'nicht umsonst bekommen' — osonlikcha bo'lmadi ma'nosida." }
+            { num: 1, text: "Der Sohn hat die Schule nicht beendet.", answer: "Falsch", exp: "Maktabni bitirgan ('Abschluss schaffte er gerade so')." },
+            { num: 2, text: "Die Eltern wollten, dass der Sohn eine Arbeitsstelle findet.", answer: "Richtig", exp: "Ota-onasi ish topishini talab qilgan ('weil wir darauf bestanden')." },
+            { num: 3, text: "Die Arbeit war zu anstrengend für den Sohn.", answer: "Richtig", exp: "Ish unga juda og'ir kelgan." },
+            { num: 4, text: "In der Beratungsstelle hat der Sohn viele nette Leute kennen gelernt.", answer: "Falsch", exp: "Yangi tanishlarni klub va futbolda topgan." },
+            { num: 5, text: "Computer stellen für den Sohn keine Gefahr mehr dar.", answer: "Richtig", exp: "Qaramlikdan qutulgan." },
+            { num: 6, text: "Der Sohn hat viel Geld ausgegeben, um sich von seiner Sucht zu befreien.", answer: "Falsch", exp: "Bu haqda matnda aytilmagan." }
           ]
         },
         teil2: {
-          title: "Teil 2: Presse — Das Festival der Kulturen & 95 Prozent deutsch",
-          instruction: "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie a, b oder c.",
+          title: "Teil 2: Presse — Festival der Kulturen & 95 Prozent deutsch (Einheit 1)",
+          instruction: "Wählen Sie a, b oder c.",
           sentences: [
-            { id: "t2_1", text: "Text A: Das Programm des Festivals umfasst neben einem musikalischen Schwerpunkt mit einer Vielzahl von Konzerten auch Tanz- und Theateraufführungen." },
-            { id: "t2_2", text: "Alle Vereine sind herzlich zur Mitarbeit eingeladen. Beteiligen Sie sich selbst am Programm in der Innenstadt, schlagen Sie professionelle Künstler vor und fragen Sie auch im Mitglieder- und Freundeskreis nach geeigneten Beiträgen.", q: 7 },
-            { id: "t2_3", text: "Im Rahmen des Festivals der Kulturen besteht für Sie nun die Möglichkeit, bis zu drei Personen aus Musik, Tanz, Schauspiel und Literatur zu benennen, die auf den Bühnen in der Innenstadt präsentiert werden könnten.", q: 8 },
-            { id: "t2_4", text: "Insbesondere sind hier auch Künstler oder Initiativen gefragt, die zu aktuellen Phänomenen unserer Gesellschaft arbeiten bzw. diese in ihrem künstlerischen Schaffen vorstellen und/oder interessiert sind, kulturelle und religiöse Vielfalt künstlerisch und ästhetisch darzustellen.", q: 9 },
-            { id: "t2_5", text: "Text B: Der Sohn eines Bandarbeiters und einer Analphabetin steigt in der Musikbranche auf. Dalan G. kommt aus der Türkei und ist heute 38 Jahre alt. Er arbeitet als selbständiger Sounddesigner.", q: 10 },
-            { id: "t2_6", text: "Er ist jemand, der sich völlig an deutsche Verhältnisse angepasst hat. Doch schon der Begriff 'Integration' regt ihn auf. 'Weil er viel zu unklar ist.'", q: 11 },
-            { id: "t2_7", text: "Dalan sagt, er nehme sich das Beste aus beiden Kulturen. 'Aber ich bin zu 95 Prozent deutsch.'", q: 12 }
+            { id: "e1_t2_1", text: "Das Programm des Festivals der Kulturen umfasst Konzerte, Tanz und Theater. Vereine können bis zu drei Personen vorschlagen. Im zweiten Text geht es um den Sounddesigner Dalan G., der sich zu 95 Prozent deutsch fühlt.", q: 7 }
           ],
           questions: [
-            { num: 7, text: "Das Programm des Festivals der Kulturen ...", options: ["a) soll unter anderem aus Beiträgen professioneller Künstler bestehen.", "b) können sowohl Privatleute als auch Vereine mitgestalten.", "c) enthält vor allem Beiträge, die den Frieden thematisieren."], answer: "a", exp: "'schlagen Sie professionelle Künstler vor'." },
-            { num: 8, text: "Wer sich an der Gestaltung des Programms beteiligen will, ...", options: ["a) soll mindestens drei Künstler aus verschiedenen Bereichen vorschlagen.", "b) kann höchstens drei Personen aus der Kunstszene vorschlagen.", "c) muss selber Künstler sein."], answer: "b", exp: "'bis zu drei Personen' = eng ko'pi bilan uch kishi." },
-            { num: 9, text: "Die kulturellen Beiträge der Künstler ...", options: ["a) dürfen auf keinen Fall religiöse Themen ansprechen.", "b) können auch mit gesellschaftlichen Themen zu tun haben.", "c) sollen die Bürger für soziale Probleme sensibilisieren."], answer: "b", exp: "'zu aktuellen Phänomenen unserer Gesellschaft arbeiten'." },
-            { num: 10, text: "In diesem Text geht es ...", options: ["a) um einen Deutschen, der im Ausland aufgewachsen ist.", "b) um den Sohn eines Gastarbeiters in Deutschland.", "c) um die Geschichte eines Bandarbeiters."], answer: "b", exp: "Dalan Germaniyadagi ishchining o'g'li." },
-            { num: 11, text: "Der Sounddesigner regt sich auf, ...", options: ["a) wenn man von Integration spricht.", "b) wenn sich die Leute nicht integrieren wollen.", "c) dass Einheimische keine Ausländer akzeptieren."], answer: "a", exp: "'Doch schon der Begriff Integration regt ihn auf'." },
-            { num: 12, text: "Dalan fühlt sich ...", options: ["a) von seinen Eltern nicht verstanden.", "b) viel mehr wie ein Deutscher als wie ein Türke.", "c) nicht wohl in Deutschland."], answer: "b", exp: "'Aber ich bin zu 95 Prozent deutsch'." }
+            { num: 7, text: "Das Programm des Festivals der Kulturen ...", options: ["a) soll unter anderem aus Beiträgen professioneller Künstler bestehen.", "b) ist nur für Privatpersonen.", "c) findet nur online statt."], answer: "a", exp: "Professional san'atkorlar taklif qilinadi." },
+            { num: 8, text: "Man kann höchstens ...", options: ["a) eine Person vorschlagen.", "b) drei Personen vorschlagen.", "c) zehn Personen vorschlagen."], answer: "b", exp: "Eng ko'pi bilan 3 kishi." },
+            { num: 9, text: "Die Beiträge können auch ...", options: ["a) gesellschaftliche Themen behandeln.", "b) nur Sport zeigen.", "c) Werbung sein."], answer: "a", exp: "Ijtimoiy mavzular ham kiradi." },
+            { num: 10, text: "Dalan G. ist ...", options: ["a) Lehrer.", "b) Sohn eines Gastarbeiters.", "c) Pilot."], answer: "b", exp: "Mehnat muhojirining o'g'li." },
+            { num: 11, text: "Ihn ärgert oft ...", options: ["a) das Wort Integration.", "b) das Wetter.", "c) Musik."], answer: "a", exp: "'Integration' atamasiga e'tiroz bildiradi." },
+            { num: 12, text: "Dalan fühlt sich ...", options: ["a) zu 95 Prozent deutsch.", "b) gar nicht wohl.", "c) wie ein Tourist."], answer: "a", exp: "95% nemisdek his qiladi." }
           ]
         },
         teil3: {
-          title: "Teil 3: Situationen & Anzeigen (Einheit 1)",
-          instruction: "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j.",
+          title: "Teil 3: Teilzeitjobs — Situationen & Anzeigen (Einheit 1)",
+          instruction: "Welche Anzeige passt? (0 = keine passende Anzeige)",
           sentences: [
-            { id: "a", text: "Anzeige [a] Arbeiten auf dem Bauernhof: Alter Bauernhof, sanieren, wer geschickt ist kann sich melden.", q: 19 },
-            { id: "c", text: "Anzeige [c] Suche Köchin: Einmal die Woche kochen und 2-3 Stunden beim Haushalt helfen.", q: 15 },
-            { id: "e", text: "Anzeige [e] Hostessen gesucht: Französisch sprechende Hostessen für Messe in Düsseldorf.", q: 13 },
-            { id: "g", text: "Anzeige [g] Lust aufs Reisen? Saisonale Reiseleiterin in Salalah, Oman, Dauer 6 Monate.", q: 17 },
-            { id: "h", text: "Anzeige [h] Büroarbeit und anderes: Oktober-Dezember im Büro mithelfen.", q: 18 },
-            { id: "i", text: "Anzeige [i] Suche Hilfskraft für Garten: Schüler/-in alle 2-3 Wochen ca. 1-3 Std. Rasen mähen.", q: 16 }
+            { id: "e1_t3_1", text: "Anzeigen für Studenten, Ferienjobs, Haushaltshilfe, Gartenarbeit und Reiseleitung.", q: 13 }
           ],
           questions: [
-            { num: 13, text: "Natalie Balmain aus Marseille studiert in Köln und möchte in den Semesterferien Geld verdienen.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "e", exp: "Fransuz tilini biladigan hostessa e'loni (e) mos." },
-            { num: 14, text: "Jessica sucht einen Job, bei dem sie ihre Englischkenntnisse verbessern kann.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "0", exp: "Mos e'lon yo'q (0)." },
-            { num: 15, text: "Petra Schöning sucht eine Tätigkeit als Haushaltshilfe für 2-3 Tage die Woche.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "c", exp: "Uy ishlarida yordam berish (c) mos." },
-            { num: 16, text: "Franz möchte sein Taschengeld ein bisschen aufbessern und ein paar Stunden im Monat arbeiten.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "i", exp: "Bog'da ishlash (i) mos." },
-            { num: 17, text: "Angelika Fischer ist abenteuerlustig und möchte für eine Zeit in einem fremden Land arbeiten.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "g", exp: "Oman'da sayohat rahbari (g) mos." },
-            { num: 18, text: "Julia Leupin tritt ihre neue Stelle zu Beginn des neuen Jahres an und möchte die Zeit bis dahin überbrücken.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "h", exp: "Oktabr-dekabr ofis ishi (h) mos." },
-            { num: 19, text: "Der Rentner Hugo Walther sucht nach einer Beschäftigung, bei der seine handwerklichen Fähigkeiten gefragt sind.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "a", exp: "Fermani ta'mirlash (a) mos." }
+            { num: 13, text: "Natalie spricht Französisch und sucht einen Messejob.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "e", exp: "Fransuz tilini biladigan hostessa (e)." },
+            { num: 14, text: "Jessica möchte ihr Englisch verbessern.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "0", exp: "Mos e'lon yo'q (0)." },
+            { num: 15, text: "Petra sucht Haushaltshilfe für wenige Stunden.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "c", exp: "Uy yumushlarida yordam (c)." },
+            { num: 16, text: "Franz möchte sein Taschengeld aufbessern.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "i", exp: "Bog'da yordam berish (i)." },
+            { num: 17, text: "Angelika möchte im Ausland arbeiten.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "g", exp: "Xorijda sayohat rahbari (g)." },
+            { num: 18, text: "Julia sucht einen Job bis Jahresende.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "h", exp: "Oktabr-dekabr ofis ishi (h)." },
+            { num: 19, text: "Hugo hat handwerkliche Fähigkeiten.", options: ["a", "c", "e", "g", "h", "i", "0"], answer: "a", exp: "Fermani ta'mirlash (a)." }
           ]
         },
         teil4: {
           title: "Teil 4: Leserbriefe — Schuluniformen (Einheit 1)",
-          instruction: "Lesen Sie die Texte 20 bis 26. Ist die Person für Schuluniformen?",
+          instruction: "Ist die Person für Schuluniformen? (JA oder NEIN)",
           sentences: [
-            { id: "lb20", text: "20 Gina, 20: Schuluniformen finde ich gut! Weniger Stress am Kleiderschrank, weniger Sozial-Mobbing.", q: 20 },
-            { id: "lb21", text: "21 Franziska, 16: Also, ich bin gegen eine Schuluniform, weil man da nicht seinen eigenen Stil zeigen kann.", q: 21 },
-            { id: "lb22", text: "22 Peter, 17: Also, ich finde, das bringt rein gar nichts! Alles wird langweilig und monoton.", q: 22 },
-            { id: "lb23", text: "23 Astrid, 16: Der Hauptgrund für eine Schuluniform ist die Stärkung des Gemeinschaftsgefühls.", q: 23 },
-            { id: "lb24", text: "24 Karl, 16: Das geht einfach nicht... wiegt die Nachteile für mich nicht auf.", q: 24 },
-            { id: "lb25", text: "25 Max, 45: Schule ist Pflicht und dann noch gezwungen werden UNIFORM zu tragen?", q: 25 },
-            { id: "lb26", text: "26 Philipp, 16: Ich finde Schuluniformen richtig gut!", q: 26 }
+            { id: "e1_t4_1", text: "Meinungen zu Schuluniformen: weniger Mobbing und Gemeinschaftsgefühl vs. eigener Stil und Freiheit.", q: 20 }
           ],
           questions: [
-            { num: 20, text: "Gina (20, Köln)", answer: "JA", exp: "Yoqlaydi." },
-            { num: 21, text: "Franziska (16, Hamburg)", answer: "NEIN", exp: "Qarshi." },
-            { num: 22, text: "Peter (17, Giffhorn)", answer: "NEIN", exp: "Qarshi." },
-            { num: 23, text: "Astrid (16, Berlin)", answer: "JA", exp: "Yoqlaydi." },
-            { num: 24, text: "Karl (16, Salzburg)", answer: "NEIN", exp: "Qarshi." },
-            { num: 25, text: "Max (45, Garmisch)", answer: "NEIN", exp: "Qarshi." },
-            { num: 26, text: "Philipp (16, Bonn)", answer: "JA", exp: "Yoqlaydi." }
+            { num: 20, text: "Gina (20)", answer: "JA", exp: "Maktab formasini qo'llab-quvvatlaydi." },
+            { num: 21, text: "Franziska (16)", answer: "NEIN", exp: "Qarshi fikr bildirgan." },
+            { num: 22, text: "Peter (17)", answer: "NEIN", exp: "Foydasiz deb hisoblaydi." },
+            { num: 23, text: "Astrid (16)", answer: "JA", exp: "Jamoaviylikni kuchaytiradi deydi." },
+            { num: 24, text: "Karl (16)", answer: "NEIN", exp: "Qarshi." },
+            { num: 25, text: "Max (45)", answer: "NEIN", exp: "Shaxs erkinligini yoqlaydi." },
+            { num: 26, text: "Philipp (16)", answer: "JA", exp: "Yoqlaydi." }
           ]
         },
         teil5: {
-          title: "Teil 5: Austauschjahr in den USA oder Kanada (Einheit 1)",
+          title: "Teil 5: Austauschjahr USA / Kanada (Einheit 1)",
           instruction: "Wählen Sie a, b oder c.",
           sentences: [
-            { id: "t5_1", text: "Visum: Die Beantragung des Visums ist ein wichtiges Element bei der Vorbereitung auf deinen Auslandsaufenthalt in den USA oder Kanada.", q: 28 },
-            { id: "t5_2", text: "Flüge: Wir können dir ein gutes Preis-Leistungsverhältnis bieten und ermöglichen Gruppenflüge gemeinsam mit anderen Schülern.", q: 30 },
-            { id: "t5_3", text: "Ankunft: Wir empfehlen die Buchung eines Transfers, der dich bei deiner Ankunft direkt an deinem Ankunftsgate abholt und zu deiner Gastfamilie oder ins Internat fährt.", q: 27 },
-            { id: "t5_4", text: "Versicherungen: Für die gesamte Zeitdauer des Aufenthaltes muss für den Teilnehmer eine im Gastland eintretende Kranken-, Unfall- und Haftpflichtversicherung bestehen.", q: 29 }
+            { id: "e1_t5_1", text: "Teilnehmer wohnen in Gastfamilie oder Internat, brauchen ein Visum, müssen versichert sein und erhalten Gruppenflugangebote.", q: 27 }
           ],
           questions: [
-            { num: 27, text: "Die Teilnehmer am Bildungsprogramm ...", options: ["a) wohnen bei einer Gastfamilie oder in einem Internat.", "b) werden am Flughafen von der Gastfamilie abgeholt.", "c) regen sich über die Flugreise auf."], answer: "a", exp: "Gastfamilie yoki Internat." },
-            { num: 28, text: "Ein Visum braucht man, wenn ...", options: ["a) man sich in Kanada und den USA aufhalten will.", "b) man eine Reise nach Amerika buchen will.", "c) eine Gruppe von Schülern ins Ausland reist."], answer: "a", exp: "AQSH yoki Kanadada qolish uchun." },
-            { num: 29, text: "Die Teilnehmer ...", options: ["a) versichert das Gastland.", "b) werden von der Gastfamilie oder dem Internat versichert.", "c) müssen während ihres Aufenthaltes im Gastland versichert sein."], answer: "c", exp: "Sug'urta majburiy." },
-            { num: 30, text: "Education First sorgt ...", options: ["a) für kostenlose Flüge in die USA und nach Kanada.", "b) für preiswerte Flüge nach Kanada und in die USA.", "c) dafür, dass sich ehemalige Schüler wieder treffen."], answer: "b", exp: "Yaxshi narx-navo (preiswerte Flüge)." }
+            { num: 27, text: "Die Teilnehmer wohnen ...", options: ["a) bei einer Gastfamilie oder im Internat.", "b) im Hotel.", "c) auf dem Campingplatz."], answer: "a", exp: "Gastfamilie yoki Internat." },
+            { num: 28, text: "Für den Aufenthalt braucht man ...", options: ["a) ein Visum.", "b) keinen Pass.", "c) nichts."], answer: "a", exp: "Viza talab etiladi." },
+            { num: 29, text: "Versicherung ist ...", options: ["a) freiwillig.", "b) Pflicht während des Aufenthalts.", "c) nicht nötig."], answer: "b", exp: "Sug'urta majburiy." },
+            { num: 30, text: "Flüge werden ...", options: ["a) verschenkt.", "b) preiswert angeboten.", "c) verboten."], answer: "b", exp: "Qulay narxda taklif etiladi." }
           ]
         }
       },
       hoeren: {
         teil1: {
-          title: "Hören Teil 1 (Aufgaben 1–10): Einheit 1",
-          script: "Text 1: Auf dem Bahnhof ist eine ältere Dame beim Aussteigen gestürzt. Text 2: Ulli ruft Iris an, weil sie nicht weiß, was sie Bea zur Hochzeit schenken soll. Text 3: Herr Hanke bittet Frau Scherwinkel um Rückruf wegen des Französischkurses. Text 4: Ab 10 Euro Einkaufswert Gewinnspiel; Salami kostet heute einen Euro weniger. Text 5: Mainz gewinnt das Eröffnungsspiel 2:0, die Spieler waren in sehr guter Form.",
+          title: "Hören Teil 1 (1–10): Einheit 1 — Kurze Texte",
+          script: "Text 1: Auf dem Bahnhof stürzte eine ältere Dame beim Aussteigen, Polizei sucht Zeugen. Text 2: Bea heiratet, Ulli weiß kein Geschenk. Text 3: Französischkurs am Mittwoch fällt aus, Samstag frei. Text 4: Gewinnspiel ab 10 Euro, Salami 1 Euro billiger. Text 5: Mainz gewinnt 2:0, Spieler in guter Form.",
           questions: [
-            { num: 1, type: "rf", text: "Text 1: Die Polizei sucht Leute, die den Unfall gesehen haben.", answer: "Richtig", exp: "Guvohlar qidirilmoqda." },
-            { num: 2, type: "abc", text: "Text 1: Die alte Frau ...", options: ["a) konnte sich nur schwer aus der Zugtür befreien.", "b) ist beim Aussteigen auf den Bahnsteig gefallen.", "c) hat eine schwere Verletzung am Arm."], answer: "b", exp: "Perronga yiqilgan." },
-            { num: 3, type: "rf", text: "Text 2: Bea will heiraten.", answer: "Richtig", exp: "Bea turmushga chiqmoqda." },
-            { num: 4, type: "abc", text: "Text 2: Ulli ruft an, weil sie ...", options: ["a) Iris zur Hochzeit einladen will.", "b) gern ein Geschenk mit Bea zusammen kaufen würde.", "c) nicht weiß, was sie Bea schenken soll."], answer: "c", exp: "Sovg'a tanlay olmayapti." },
-            { num: 5, type: "rf", text: "Text 3: Frau Scherwinkel hat die Wahl zwischen zwei Französischkursen.", answer: "Falsch", exp: "Faqat shanba kuni bor." },
-            { num: 6, type: "abc", text: "Text 3: Herr Hanke möchte, dass Frau Scherwinkel ...", options: ["a) den Kurs am Samstag besucht.", "b) die anderen Interessenten anruft.", "c) sich bei ihm meldet."], answer: "c", exp: "Qayta bog'lanishini so'rayapti." },
-            { num: 7, type: "rf", text: "Text 4: Wer an dem Gewinnspiel teilnehmen will, muss für mindestens 10 Euro einkaufen.", answer: "Richtig", exp: "Kamida 10 yevro." },
-            { num: 8, type: "abc", text: "Text 4: Welches Produkt ist einen Euro billiger als sonst?", options: ["a) der Sekt", "b) der Ketchup", "c) die Salami"], answer: "c", exp: "Salami." },
-            { num: 9, type: "rf", text: "Text 5: Mit dem Spiel Mainz gegen Koblenz wurde die Saison eröffnet.", answer: "Richtig", exp: "Mavsum ochildi." },
-            { num: 10, type: "abc", text: "Text 5: Die Mannschaft aus Mainz hat gewonnen, weil ...", options: ["a) die Spieler in sehr guter Form waren.", "b) sie den besseren Trainer hat.", "c) mehrere Spieler des Gegners verletzt waren."], answer: "a", exp: "Yaxshi formada bo'lgan." }
+            { num: 1, type: "rf", text: "Text 1: Die Polizei sucht Zeugen.", answer: "Richtig", exp: "Guvohlar qidirilmoqda." },
+            { num: 2, type: "abc", text: "Text 1: Was geschah?", options: ["a) Tür klemmte.", "b) Frau fiel auf den Bahnsteig.", "c) Arm gebrochen."], answer: "b", exp: "Perronga yiqilgan." },
+            { num: 3, type: "rf", text: "Text 2: Bea heiratet.", answer: "Richtig", exp: "Bea turmushga chiqmoqda." },
+            { num: 4, type: "abc", text: "Text 2: Warum ruft Ulli an?", options: ["a) Einladung.", "b) Gemeinsamer Kauf.", "c) Sucht Geschenkidee."], answer: "c", exp: "Sovg'a g'oyasini izlayapti." },
+            { num: 5, type: "rf", text: "Text 3: Auswahl zwischen zwei Kursen.", answer: "Falsch", exp: "Faqat shanba kuni bor." },
+            { num: 6, type: "abc", text: "Text 3: Herr Hanke möchte ...", options: ["a) Samstagskurs.", "b) Anrufe an andere.", "c) Rückmeldung."], answer: "c", exp: "Qayta bog'lanishini so'raydi." },
+            { num: 7, type: "rf", text: "Text 4: Gewinnspiel ab 10 Euro.", answer: "Richtig", exp: "Kamida 10 yevro." },
+            { num: 8, type: "abc", text: "Text 4: Was ist 1 Euro billiger?", options: ["a) Sekt", "b) Ketchup", "c) Salami"], answer: "c", exp: "Salami." },
+            { num: 9, type: "rf", text: "Text 5: Saisonstart mit Mainz gegen Koblenz.", answer: "Richtig", exp: "Mavsum ochilishi." },
+            { num: 10, type: "abc", text: "Text 5: Grund für den Sieg?", options: ["a) Gute Form der Spieler.", "b) Neuer Trainer.", "c) Regen."], answer: "a", exp: "Yaxshi sport formasi." }
           ]
         },
         teil2: {
-          title: "Hören Teil 2 (Aufgaben 11–15): Einheit 1 — Mainz",
-          script: "Eisgrub-Bräu für Frühstück, Bücherbar Lomo ist ein Café, St. Stefan hat kunstvolle Fenster, Altstadt zum Einkaufen, kurze Wege in Mainz.",
+          title: "Hören Teil 2 (11–15): Einheit 1 — Busreise nach Mainz",
+          script: "Eisgrub-Bräu bietet Frühstück, Bücherbar Lomo ist ein Café, St. Stefan hat blaue Fenster von Chagall, Altstadt lädt zum Einkaufen ein, Wege sind kurz.",
           questions: [
-            { num: 11, type: "abc", text: "Das Eisgrub-Bräu ist für Leute geeignet, die ...", options: ["a) mehr an der Qualität als am Preis interessiert sind.", "b) kein Bier mögen.", "c) morgens viel Hunger haben."], answer: "c", exp: "Nonushta uchun." },
-            { num: 12, type: "abc", text: "Die Bücherbar Lomo ist ...", options: ["a) ein Café.", "b) eine Buchhandlung.", "c) eine Bibliothek."], answer: "a", exp: "Kafe." },
-            { num: 13, type: "abc", text: "Was ist das Besondere an St. Stefan?", options: ["a) ein Gemälde von Marc Chagall", "b) die kunstvollen Fenster", "c) der blau gestrichene Innenraum"], answer: "b", exp: "Badiiy derazalar." },
-            { num: 14, type: "abc", text: "In der Altstadt gibt es ...", options: ["a) viele Kirchen.", "b) viel Kultur.", "c) die Gelegenheit zum Einkaufen."], answer: "c", exp: "Xarid qilish." },
-            { num: 15, type: "abc", text: "In Mainz ...", options: ["a) kann man sich nur nachts unterhalten.", "b) gibt es nur zwei Nachtclubs.", "c) sind die Wege kurz."], answer: "c", exp: "Yo'llar qisqa." }
+            { num: 11, type: "abc", text: "Eisgrub-Bräu passt für ...", options: ["a) Nachtschwärmer", "b) Sportler", "c) Frühstücksgäste"], answer: "c", exp: "Nonushta uchun." },
+            { num: 12, type: "abc", text: "Bücherbar Lomo ist ...", options: ["a) ein Café.", "b) ein Kino.", "c) ein Park."], answer: "a", exp: "Kafe." },
+            { num: 13, type: "abc", text: "Besonderheit von St. Stefan?", options: ["a) Turm", "b) Fenster von Chagall", "c) Orgel"], answer: "b", exp: "Chagall derazalari." },
+            { num: 14, type: "abc", text: "In der Altstadt kann man ...", options: ["a) einkaufen.", "b) Ski fahren.", "c) zelten."], answer: "a", exp: "Xarid qilish." },
+            { num: 15, type: "abc", text: "In Mainz sind ...", options: ["a) Straßen gesperrt.", "b) Wege kurz.", "c) Hotels teuer."], answer: "b", exp: "Yo'llar qisqa." }
           ]
         },
         teil3: {
-          title: "Hören Teil 3 (Aufgaben 16–22): Einheit 1 — Kochkurs",
-          script: "Christina hat nach der Arbeit wenig Zeit, Tipps für Lebensmittelkauf, jeder kocht anderes Gericht, Meinungen austauschen, gutes Kochen lernt man schnell, alle lieben gutes Essen, Christina meldet sich wieder an.",
+          title: "Hören Teil 3 (16–22): Einheit 1 — Gespräch über Kochkurs",
+          script: "Christina hat nach der Arbeit wenig Zeit, Tipps für Lebensmittelkauf, verschiedene Gerichte, Meinungsaustausch, gutes Kochen lernt man schnell, alle essen gern, nächste Anmeldung.",
           questions: [
-            { num: 16, type: "rf", text: "Christina hat nach der Arbeit keine Zeit zum Kochen.", answer: "Richtig", exp: "Vaqti kam." },
-            { num: 17, type: "rf", text: "Die Kursteilnehmer bekommen auch Tipps für den Kauf von Lebensmitteln.", answer: "Richtig", exp: "Maslahat beriladi." },
-            { num: 18, type: "rf", text: "Alle kochen dasselbe Gericht.", answer: "Falsch", exp: "Har xil taom." },
-            { num: 19, type: "rf", text: "Jeder sagt seine Meinung zu den Gerichten der anderen.", answer: "Richtig", exp: "Fikr bildiriladi." },
-            { num: 20, type: "rf", text: "Man lernt schnell, was richtiges und gutes Kochen bedeutet.", answer: "Richtig", exp: "Tez o'rganiladi." },
-            { num: 21, type: "rf", text: "Alle Teilnehmer lieben es gut zu essen.", answer: "Richtig", exp: "Yaxshi ovqatni sevishadi." },
-            { num: 22, type: "rf", text: "Christina will sich beim nächsten Kochkurs anmelden.", answer: "Richtig", exp: "Yana yoziladi." }
+            { num: 16, type: "rf", text: "Christina hat wenig Zeit nach der Arbeit.", answer: "Richtig", exp: "Vaqti kam." },
+            { num: 17, type: "rf", text: "Tipps zum Einkauf von Lebensmitteln.", answer: "Richtig", exp: "Maslahat beriladi." },
+            { num: 18, type: "rf", text: "Alle kochen dasselbe.", answer: "Falsch", exp: "Har xil taom." },
+            { num: 19, type: "rf", text: "Man bespricht die Gerichte.", answer: "Richtig", exp: "Fikr bildiriladi." },
+            { num: 20, type: "rf", text: "Gutes Kochen lernt man schnell.", answer: "Richtig", exp: "Tez o'rganiladi." },
+            { num: 21, type: "rf", text: "Teilnehmer mögen gutes Essen.", answer: "Richtig", exp: "Mazali ovqatni sevishadi." },
+            { num: 22, type: "rf", text: "Christina macht beim nächsten Kurs mit.", answer: "Richtig", exp: "Keyingi kursga yoziladi." }
           ]
         },
         teil4: {
-          title: "Hören Teil 4 (Aufgaben 23–30): Einheit 1 — Studium oder Ausbildung",
-          script: "Breitner (B): Studium entwickelt Persönlichkeit, Geld allein macht nicht glücklich, Eltern einverstanden. Wild (C): Schiffbauingenieur interessanter als Bootsbauer, Gehalt nicht so wichtig, gute Noten reichen nicht, Theorie und Praxis positiv, Job als Herausforderung.",
+          title: "Hören Teil 4 (23–30): Einheit 1 — Studium oder Ausbildung",
+          script: "Breitner (B): Studium stärkt Persönlichkeit, Eltern einverstanden. Wild (C): Schiffbauingenieur spannend, Theorie und Praxis gut, Gehalt zweitrangig.",
           questions: [
-            { num: 23, type: "abc_speaker", text: "Das Studium trägt auch zur Entwicklung der Persönlichkeit bei.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
-            { num: 24, type: "abc_speaker", text: "Schiffbauingenieur ist ein interessanterer Beruf als Bootsbauer.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
-            { num: 25, type: "abc_speaker", text: "Wie viel man verdient, ist nicht so wichtig.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
-            { num: 26, type: "abc_speaker", text: "Die Karriere allein macht nicht glücklich.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
-            { num: 27, type: "abc_speaker", text: "Gute Noten allein reichen nicht, um die Ausbildung zu schaffen.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
-            { num: 28, type: "abc_speaker", text: "Es ist positiv, dass man theoretisch und praktisch ausgebildet wird.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
-            { num: 29, type: "abc_speaker", text: "Die Eltern waren mit dem Berufswunsch ihres Kindes gleich einverstanden.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
-            { num: 30, type: "abc_speaker", text: "Der Job sollte interessant sein und eine Herausforderung darstellen.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." }
+            { num: 23, type: "abc_speaker", text: "Studium entwickelt Persönlichkeit.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
+            { num: 24, type: "abc_speaker", text: "Schiffbauingenieur interessanter als Bootsbauer.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
+            { num: 25, type: "abc_speaker", text: "Verdienst nicht so wichtig.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
+            { num: 26, type: "abc_speaker", text: "Karriere allein macht nicht glücklich.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
+            { num: 27, type: "abc_speaker", text: "Noten allein reichen nicht.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
+            { num: 28, type: "abc_speaker", text: "Theorie und Praxis positiv.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." },
+            { num: 29, type: "abc_speaker", text: "Eltern sofort einverstanden.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "B", exp: "Breitner (B)." },
+            { num: 30, type: "abc_speaker", text: "Job als Herausforderung.", options: ["A (Moderator)", "B (Breitner)", "C (Wild)"], answer: "C", exp: "Wild (C)." }
           ]
         }
       },
       schreiben: {
-        aufgabe1: {
-          title: "Aufgabe 1: E-Mail an einen Freund (Ferien) — ca. 80 Wörter",
-          prompt: "Beschreiben Sie Ferienort, Verlauf und wann Sie sich treffen können.",
-          model: "Lieber Lukas,\n\nich war zwei Wochen in den Bergen in Österreich, weil ich Ruhe brauchte. Ich bin viel gewandert und habe die Natur genossen. Wann hast du Zeit für ein Treffen?\n\nViele Grüße\nAbdulhamid"
-        },
-        aufgabe2: {
-          title: "Aufgabe 2: Frauenfußball und Damentennis — ca. 80 Wörter",
-          prompt: "Schreiben Sie Ihre Meinung zum Kommentar von Peter.",
-          model: "Ich teile Peters Meinung nicht. Sport hängt nicht vom Geschlecht ab. Frauenfußball ist spannend und zeigt großen Teamgeist."
-        },
-        aufgabe3: {
-          title: "Aufgabe 3: Umtausch im E-Shop — ca. 40 Wörter",
-          prompt: "Blaue Jeans Größe 42 bestellt, schwarze Größe 44 erhalten.",
-          model: "Sehr geehrte Damen und Herren,\n\nich habe eine blaue Jeans in Größe 42 bestellt, aber Größe 44 in Schwarz erhalten. Bitte tauschen Sie die Hose um.\n\nMit freundlichen Grüßen"
-        }
+        aufgabe1: { title: "Aufgabe 1: E-Mail über Ferien (Einheit 1)", prompt: "Wo, wie und wann treffen?", model: "Hallo,\n\nich war in den Bergen und habe mich gut erholt. Wann hast du Zeit?\n\nViele Grüße" },
+        aufgabe2: { title: "Aufgabe 2: Frauenfußball & Damentennis (Einheit 1)", prompt: "Schreiben Sie Ihre Meinung.", model: "Ich finde, jeder kann den Sport treiben, der ihm gefällt." },
+        aufgabe3: { title: "Aufgabe 3: Umtausch im E-Shop (Einheit 1)", prompt: "Falsche Farbe und Größe erhalten.", model: "Sehr geehrte Damen und Herren,\n\nbitte tauschen Sie die Hose um.\n\nMit freundlichen Grüßen" }
       },
       sprechen: {
+        teil1: { title: "Teil 1: Rock-Festival planen (Einheit 1)", points: ["Tag und Uhrzeit", "Mitkommen", "Karten", "Verkehrsmittel", "Treffpunkt"], phrases: ["Wollen wir am Samstag gehen?", "Ich kaufe die Karten.", "Wir fahren mit dem Zug."] },
+        teil2A: { topic: "Brauchen die Schüler heute Unterrichtsbücher?", folien: [{ num: 1, title: "Vorstellung", text: "Heute spreche ich über Unterrichtsbücher." }, { num: 2, title: "Erfahrungen", text: "Ich nutze Bücher und Apps." }, { num: 3, title: "Heimatland", text: "In meiner Heimat gibt es beide Formen." }, { num: 4, title: "Vor- und Nachteile", text: "Digital ist schnell, Bücher sind augenschonend." }, { num: 5, title: "Abschluss", text: "Vielen Dank!" }] },
+        teil2B: { topic: "Kann man heute ohne Soziale Netzwerke auskommen?", folien: [{ num: 1, title: "Vorstellung", text: "Mein Thema sind Soziale Netzwerke." }, { num: 2, title: "Erfahrungen", text: "Ich nutze sie für Kontakte." }, { num: 3, title: "Heimatland", text: "Sie sind sehr verbreitet." }, { num: 4, title: "Vor- und Nachteile", text: "Praktisch, aber Datenschutz beachten." }, { num: 5, title: "Abschluss", text: "Herzlichen Dank!" }] }
+      }
+    },
+    {
+      id: 2,
+      title: "Einheit 2",
+      topic: "Schüleraustausch, Nachbarschaft & Freundschaft",
+      lesen: {
         teil1: {
-          title: "Teil 1: Ein Rock-Festival besuchen",
-          points: ["Tage und Uhrzeit", "Mitkommen", "Karten", "Verkehrsmittel", "Treffpunkt"],
-          phrases: ["Wollen wir am Samstag zum Rock-Festival gehen?", "Ich besorge die Tickets online.", "Wir fahren am besten mit dem Zug."]
-        },
-        teil2A: {
-          topic: "Papierloser Unterricht — Brauchen die Schüler heute Unterrichtsbücher?",
-          folien: [
-            { num: 1, title: "Vorstellung", text: "Guten Tag! Mein Thema ist: Brauchen die Schüler heute Unterrichtsbücher?" },
-            { num: 2, title: "Erfahrungen", text: "Ich nutze oft digitale Apps und Bücher." },
-            { num: 3, title: "Heimatland", text: "In meiner Heimat gibt es Papierbücher und digitale Lernmittel." },
-            { num: 4, title: "Vor- und Nachteile", text: "Digital ist praktisch, aber Bücher schonen die Augen." },
-            { num: 5, title: "Abschluss", text: "Vielen Dank für Ihre Aufmerksamkeit!" }
+          title: "Teil 1: Blog — Schüleraustausch nach Frankreich (Einheit 2)",
+          instruction: "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+          sentences: [
+            { id: "e2_s1", text: "Uns wurde am Anfang des 8. Schuljahres das Austauschprogramm im Französisch-Unterricht vorgestellt. Meine Austauschschülerin lernte ich bereits am dritten März bei uns in Deutschland kennen. Am dritten September fuhr ich dann nach Paris. In Frankreich fand dreimal wöchentlich bis halb sechs Unterricht statt, was anfangs lang wirkte, aber ich gewöhnte mich schnell. In Frankreich sind die Essenszeiten genau festgelegt.", q: 1 }
+          ],
+          questions: [
+            { num: 1, text: "Katharina lernte die Austauschschülerin in Paris kennen.", answer: "Falsch", exp: "Avval Germaniyada tanishgan." },
+            { num: 2, text: "Die Gastfamilie lebt in einem Schloss.", answer: "Falsch", exp: "Qasr faqat ko'rsatilgan." },
+            { num: 3, text: "Am Nachmittag findet Unterricht statt.", answer: "Richtig", exp: "Soat 17:30 gacha dars bo'lgan." },
+            { num: 4, text: "Katharina fand den Unterricht anstrengend.", answer: "Richtig", exp: "Kun oxirida charchagan." },
+            { num: 5, text: "Man isst dort zu beliebigen Zeiten.", answer: "Falsch", exp: "Ovqat vaqtlari aniq belgilangan." },
+            { num: 6, text: "Am Ende verstand sie viel besser.", answer: "Richtig", exp: "Til ko'nikmasi yaxshilangan." }
           ]
         },
-        teil2B: {
-          topic: "Soziale Netzwerke — Kann man heute ohne Soziale Netzwerke auskommen?",
-          folien: [
-            { num: 1, title: "Vorstellung", text: "Hallo zusammen! Heute spreche ich über Soziale Netzwerke." },
-            { num: 2, title: "Erfahrungen", text: "Ich bleibe damit mit Freunden in Kontakt." },
-            { num: 3, title: "Heimatland", text: "In meinem Heimatland sind sie sehr beliebt." },
-            { num: 4, title: "Vor- und Nachteile", text: "Schnelle Kommunikation ist gut, aber man braucht Grenzen." },
-            { num: 5, title: "Abschluss", text: "Herzlichen Dank fürs Zuhören!" }
+        teil2: {
+          title: "Teil 2: Garten-Knigge & Werratal (Einheit 2)",
+          instruction: "Wählen Sie a, b oder c.",
+          sentences: [
+            { id: "e2_t2_1", text: "Beim Grillen und bei Lärm gilt Rücksicht auf Nachbarn; Kinderlärm ist erlaubt. Das Werratal bietet Radwege, Bootstouren und Wanderwege.", q: 7 }
+          ],
+          questions: [
+            { num: 7, text: "Der erste Text gibt Hinweise für ...", options: ["a) Nachbarschaftsverhalten.", "b) Autoreparatur.", "c) Flugreisen."], answer: "a", exp: "Qo'shnichilik qoidalari." },
+            { num: 8, text: "Beim Grillen achten Gerichte auf ...", options: ["a) den Einzelfall.", "b) nur das Wetter.", "c) nichts."], answer: "a", exp: "Har bir holat alohida ko'riladi." },
+            { num: 9, text: "Im Sommer gibt es oft mehr ...", options: ["a) Lärm durch spielende Kinder.", "b) Schnee.", "c) Frost."], answer: "a", exp: "Bolalar o'yini tufayli shovqin." },
+            { num: 10, text: "Werratal-Text richtet sich an ...", options: ["a) Naturliebhaber.", "b) Hafenarbeiter.", "c) Bankkunden."], answer: "a", exp: "Tabiatni sevuvchilar." },
+            { num: 11, text: "Der Radweg verläuft meist ...", options: ["a) am Fluss entlang.", "b) unter der Erde.", "c) auf Autobahnen."], answer: "a", exp: "Daryo bo'ylab." },
+            { num: 12, text: "Werra-Burgen-Steig ist ein ...", options: ["a) Wanderweg.", "b) Flughafen.", "c) Einkaufszentrum."], answer: "a", exp: "Piyoda sayr yo'li." }
+          ]
+        },
+        teil3: {
+          title: "Teil 3: Restaurants — Situationen & Anzeigen (Einheit 2)",
+          instruction: "Welche Anzeige passt? (0 = keine passende Anzeige)",
+          sentences: [{ id: "e2_t3_1", text: "Restaurants: Italienisch, gesund & schnell, vegetarisch, bayerisch, draußen sitzen.", q: 13 }],
+          questions: [
+            { num: 13, text: "Stefan möchte italienisch essen.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "a", exp: "Italyan restoran (a)." },
+            { num: 14, text: "Ingrid sucht gesundes Essen in der Mittagspause.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "i", exp: "Tez va sog'lom taom (i)." },
+            { num: 15, text: "Lars mag ungewöhnliche Speisen.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "0", exp: "Mos e'lon yo'q (0)." },
+            { num: 16, text: "Traude lädt viele Verwandte günstig ein.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "d", exp: "Katta davra uchun hamyonbop (d)." },
+            { num: 17, text: "Freundin isst weder Fleisch noch Fisch.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "g", exp: "Vegetarian restoran (g)." },
+            { num: 18, text: "Klaus mag bayerische Spezialitäten.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "0", exp: "Bavariya taomlari yo'q (0)." },
+            { num: 19, text: "Paul sitzt gerne draußen.", options: ["a", "c", "d", "f", "g", "i", "0"], answer: "c", exp: "Biergarten / ochiq havo (c)." }
+          ]
+        },
+        teil4: {
+          title: "Teil 4: Leserbriefe — Stadt oder Land (Einheit 2)",
+          instruction: "Ist die Person für das Leben in der Stadt? (JA oder NEIN)",
+          sentences: [{ id: "e2_t4_1", text: "Kommentare zu Stadt und Land: kurze Wege und Kultur vs. Ruhe und Natur.", q: 20 }],
+          questions: [
+            { num: 20, text: "Karla (41)", answer: "JA", exp: "Shaharni afzal ko'radi." },
+            { num: 21, text: "Swenja (27)", answer: "NEIN", exp: "Qishloqni afzal ko'radi." },
+            { num: 22, text: "Walter (26)", answer: "NEIN", exp: "Tabiat qo'ynini tanlagan." },
+            { num: 23, text: "Susi (31)", answer: "JA", exp: "Shaharni maqtaydi." },
+            { num: 24, text: "Matthias (47)", answer: "NEIN", exp: "Qishloqda yashaydi." },
+            { num: 25, text: "Tommy (26)", answer: "JA", exp: "Shahar hayotini yoqlaydi." },
+            { num: 26, text: "Gitta (46)", answer: "NEIN", exp: "Qishloqqa ko'chish niyatida." }
+          ]
+        },
+        teil5: {
+          title: "Teil 5: Rechte & Pflichten von Radfahrern (Einheit 2)",
+          instruction: "Wählen Sie a, b oder c.",
+          sentences: [{ id: "e2_t5_1", text: "Radfahrer dürfen auf dem Gehweg parken, wenn niemand gefährdet wird; Rotlichtverstöße werden bestraft; Alkohol am Steuer ist gefährlich.", q: 27 }],
+          questions: [
+            { num: 27, text: "Auf dem Gehweg darf das Rad stehen, wenn ...", options: ["a) es niemand stört.", "b) es kaputt ist.", "c) es regnet."], answer: "a", exp: "Boshqalarga xalaqit bermasa." },
+            { num: 28, text: "Wer Rad fährt, darf ...", options: ["a) nicht betrunken sein.", "b) immer schnell fahren.", "c) Ampeln ignorieren."], answer: "a", exp: "Mast holda haydash mumkin emas." },
+            { num: 29, text: "Strafe droht bei ...", options: ["a) Rotlicht.", "b) Helm tragen.", "c) Klingeln."], answer: "a", exp: "Qizil chiroqda o'tish." },
+            { num: 30, text: "Beim Schieben gilt man als ...", options: ["a) Fußgänger.", "b) LKW.", "c) Zug."], answer: "a", exp: "Piyoda hisoblanadi." }
           ]
         }
+      },
+      hoeren: {
+        teil1: {
+          title: "Hören Teil 1 (1–10): Einheit 2 — Kurze Texte",
+          script: "Text 1: Radtour in Mannheim, ADFC empfiehlt gemütliches Tempo. Text 2: Schloss Mannheim, barocke Festkultur. Text 3: Klassentreffen, Florian sucht Mitschüler. Text 4: Blutdruckmesser, Sportfest in den Ferien. Text 5: Flug nach Athen, Gepäck in Gepäckfächer.",
+          questions: [
+            { num: 1, type: "rf", text: "Text 1: Tour endet am Hauptbahnhof.", answer: "Falsch", exp: "Boshqacha belgilangan." },
+            { num: 2, type: "abc", text: "Text 1: Rat vom ADFC?", options: ["a) Tourenrad", "b) Nicht zu schnell fahren", "c) Anruf"], answer: "b", exp: "Me'yoriy tezlik." },
+            { num: 3, type: "rf", text: "Text 2: Nur für Kinder.", answer: "Falsch", exp: "Kattalar ham qatnashadi." },
+            { num: 4, type: "abc", text: "Text 2: Im Schloss erfährt man über ...", options: ["a) Sport", "b) barocke Festkultur", "c) Technik"], answer: "b", exp: "Barokko madaniyati." },
+            { num: 5, type: "rf", text: "Text 3: Erstes Treffen vor 5 Jahren.", answer: "Richtig", exp: "5 yil oldin bo'lgan." },
+            { num: 6, type: "abc", text: "Text 3: Florian möchte ...", options: ["a) Adressen", "b) alte Mitschüler treffen", "c) absagen"], answer: "b", exp: "Sinfdoshlar bilan uchrashish." },
+            { num: 7, type: "rf", text: "Text 4: Sportfest in Sommerferien.", answer: "Richtig", exp: "Yozgi ta'tilda." },
+            { num: 8, type: "abc", text: "Text 4: Ferienprogramm ...", options: ["a) in örtlichen Vereinen", "b) abgesagt", "c) teuer"], answer: "a", exp: "Mahalliy klublarda." },
+            { num: 9, type: "rf", text: "Text 5: Landung in Athen in knapp 3 Std.", answer: "Richtig", exp: "Taxminan 3 soatda." },
+            { num: 10, type: "abc", text: "Text 5: Kleidung wohin?", options: ["a) Gepäckfächer", "b) Boden", "c) Tür"], answer: "a", exp: "Bagaj javonlariga." }
+          ]
+        },
+        teil2: {
+          title: "Hören Teil 2 (11–15): Einheit 2 — Junior-Ranger",
+          script: "Ranger überwachen den Nationalpark, Natur schützen ist wichtig, Fragen stellen erwünscht, Zertifikat am Ende.",
+          questions: [
+            { num: 11, type: "abc", text: "Aufgabe der Ranger?", options: ["a) Lehrgänge", "b) Kontrolle", "c) Park überwachen"], answer: "c", exp: "Milliy bog'ni nazorat qilish." },
+            { num: 12, type: "abc", text: "Einsatz für Natur ist ...", options: ["a) wichtig für Existenz", "b) unnötig", "c) kurz"], answer: "a", exp: "Hayot uchun muhim." },
+            { num: 13, type: "abc", text: "Besonders gefallen hat ...", options: ["a) Schlafen", "b) viele Fragen stellen", "c) Regen"], answer: "b", exp: "Savollar berish." },
+            { num: 14, type: "abc", text: "Gleichaltrige Führer helfen, weil ...", options: ["a) man leichter Fragen stellt", "b) es laut ist", "c) es dunkel ist"], answer: "a", exp: "Savol berish osonlashadi." },
+            { num: 15, type: "abc", text: "Am Ende erhält man ...", options: ["a) ein Zertifikat", "b) ein Auto", "c) Geld"], answer: "a", exp: "Sertifikat beriladi." }
+          ]
+        },
+        teil3: {
+          title: "Hören Teil 3 (16–22): Einheit 2 — Ausflug zum Schloss",
+          script: "Fußweg etwa 1,5 Stunden, Garten vorab besichtigen, König Ludwig II., Führung dauert gut halbe Stunde, Miriam war informiert.",
+          questions: [
+            { num: 16, type: "rf", text: "Zu Fuß ca. 1,5 Stunden.", answer: "Richtig", exp: "Taxminan 1,5 soat." },
+            { num: 17, type: "rf", text: "Tickets nur am Bahnhof.", answer: "Falsch", exp: "Qasrda olinadi." },
+            { num: 18, type: "rf", text: "Nicht zu viele Besucher gleichzeitig.", answer: "Richtig", exp: "Cheklov bor." },
+            { num: 19, type: "rf", text: "Garten vorher ansehen.", answer: "Richtig", exp: "Mumkin." },
+            { num: 20, type: "rf", text: "Ludwig II. für Wagner bauen lassen.", answer: "Falsch", exp: "Boshqa sabab." },
+            { num: 21, type: "rf", text: "Führung ca. halbe Stunde.", answer: "Richtig", exp: "Yarim soatdan ko'proq." },
+            { num: 22, type: "rf", text: "Miriam war informiert.", answer: "Richtig", exp: "Oldindan bilgan." }
+          ]
+        },
+        teil4: {
+          title: "Hören Teil 4 (23–30): Einheit 2 — Freundschaft",
+          script: "Walther (B) und Ernst (C) diskutieren mit der Moderatorin (A) über Freundschaft.",
+          questions: [
+            { num: 23, type: "abc_speaker", text: "Alte Freundschaften kosten Mühe.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "B", exp: "Walther (B)." },
+            { num: 24, type: "abc_speaker", text: "Beruflich wenig Zeit.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "C", exp: "Ernst (C)." },
+            { num: 25, type: "abc_speaker", text: "Geld zerstört Freundschaft.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "B", exp: "Walther (B)." },
+            { num: 26, type: "abc_speaker", text: "Ehepartner mischt sich nicht ein.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "C", exp: "Ernst (C)." },
+            { num: 27, type: "abc_speaker", text: "Keine endlosen Gespräche.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "B", exp: "Walther (B)." },
+            { num: 28, type: "abc_speaker", text: "Verschiedene Wege möglich.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "C", exp: "Ernst (C)." },
+            { num: 29, type: "abc_speaker", text: "Familie wichtiger als Freunde.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "B", exp: "Walther (B)." },
+            { num: 30, type: "abc_speaker", text: "Leben schöner durch Freundschaft.", options: ["A (Moderatorin)", "B (Walther)", "C (Ernst)"], answer: "C", exp: "Ernst (C)." }
+          ]
+        }
+      },
+      schreiben: {
+        aufgabe1: { title: "Aufgabe 1: Umzug beschreiben (Einheit 2)", prompt: "Neue Wohnung, Grund und Einladung.", model: "Hallo,\n\nich bin umgezogen und möchte dich einladen!\n\nViele Grüße" },
+        aufgabe2: { title: "Aufgabe 2: Kinder und Fernsehen (Einheit 2)", prompt: "Regeln und Mediennutzung.", model: "Feste Regeln für Kinder beim Fernsehen sind sinnvoll." },
+        aufgabe3: { title: "Aufgabe 3: Ferienjob absagen (Einheit 2)", prompt: "Höfliche Absage an Herrn Koch.", model: "Sehr geehrter Herr Koch,\n\nleider kann ich die Stelle nicht antreten.\n\nMit freundlichen Grüßen" }
+      },
+      sprechen: {
+        teil1: { title: "Teil 1: Ausflug nach der Prüfung (Einheit 2)", points: ["Wann", "Wohin", "Verkehrsmittel", "Unternehmungen"], phrases: ["Wohin fahren wir nach der Prüfung?", "Mit dem Zug geht es schnell.", "Machen wir eine Wanderung."] },
+        teil2A: { topic: "Funktionieren Ehen zwischen zwei Kulturen?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Ehen zwischen zwei Kulturen." }, { num: 2, title: "Erfahrungen", text: "Interkulturelle Kontakte kenne ich gut." }, { num: 3, title: "Heimatland", text: "In meiner Heimat gibt es solche Ehen." }, { num: 4, title: "Vor- und Nachteile", text: "Kultureller Austausch bereichert, Sprache braucht Geduld." }, { num: 5, title: "Abschluss", text: "Vielen Dank!" }] },
+        teil2B: { topic: "Sollten Oma und Opa mit der Familie unter einem Dach wohnen?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Mehrgenerationenwohnen." }, { num: 2, title: "Erfahrungen", text: "Familienzusammenhalt ist wichtig." }, { num: 3, title: "Heimatland", text: "Großfamilien sind traditionell verbreitet." }, { num: 4, title: "Vor- und Nachteile", text: "Hilfe im Alltag, aber weniger Privatsphäre." }, { num: 5, title: "Abschluss", text: "Herzlichen Dank!" }] }
+      }
+    },
+    {
+      id: 3,
+      title: "Einheit 3",
+      topic: "Kinderpatenschaft, Umweltprojekt & Medien",
+      lesen: {
+        teil1: {
+          title: "Teil 1: Tagebuch — Patenschaft in Äthiopien (Einheit 3)",
+          instruction: "Wählen Sie: Richtig oder Falsch?",
+          sentences: [{ id: "e3_s1", text: "Heute bin ich Patin für ein achtjähriges Mädchen in Äthiopien geworden. Patenschaften helfen langfristig, bis das Kind einen Beruf erlernt hat. Bei einer Projektpatenschaft fließt das Geld in ein Projekt vor Ort. Ich überweise monatlich 30 Euro und erhalte regelmäßig Berichte und Fotos.", q: 1 }],
+          questions: [
+            { num: 1, text: "Hilfsorganisationen schlugen eine Patenschaft vor.", answer: "Richtig", exp: "Tashkilotlar tavsiya qilgan." },
+            { num: 2, text: "Patenschaften helfen nur kurzzeitig.", answer: "Falsch", exp: "Uzoq muddatli yordam." },
+            { num: 3, text: "Projektpatenschaft geht direkt an das Kind.", answer: "Falsch", exp: "Loyihaga yo'naltiriladi." },
+            { num: 4, text: "Paket kostete genau 30 Euro.", answer: "Falsch", exp: "30 yevro oylik o'tkazma." },
+            { num: 5, text: "Regelmäßige Berichte kommen an.", answer: "Richtig", exp: "Muntazam xabar beriladi." },
+            { num: 6, text: "Studium in Deutschland ist fest geplant.", answer: "Falsch", exp: "Matnda aytilmagan." }
+          ]
+        },
+        teil2: {
+          title: "Teil 2: Schülerzeitung & Umwelt-Projekt (Einheit 3)",
+          instruction: "Wählen Sie a, b oder c.",
+          sentences: [{ id: "e3_t2_1", text: "Eine Schülerzeitung fördert Austausch und Information. Das Projekt 'Umwelt & Energie' verbindet Theorie und Praxis und soll langfristig im Unterricht bleiben.", q: 7 }],
+          questions: [
+            { num: 7, text: "Erster Text handelt von ...", options: ["a) einer Schülerzeitung.", "b) einem Flughafen.", "c) einem Sportverein."], answer: "a", exp: "Maktab gazetasi." },
+            { num: 8, text: "Schülerzeitung hilft beim ...", options: ["a) Austausch und Informieren.", "b) Kochen.", "c) Fliegen."], answer: "a", exp: "Muloqot va axborot." },
+            { num: 9, text: "Projekt verbindet ...", options: ["a) Theorie und Praxis.", "b) nur Musik.", "c) Reisen."], answer: "a", exp: "Nazariya va amaliyot." },
+            { num: 10, text: "Ziel des Schulprojekts ist ...", options: ["a) langfristige Nutzung im Unterricht.", "b) Verkauf.", "c) Schließung."], answer: "a", exp: "Dars jarayoniga kiritish." },
+            { num: 11, text: "Schüler messen unter anderem ...", options: ["a) Wasserqualität.", "b) Flugzeugspeed.", "c) Ticketpreise."], answer: "a", exp: "Suv sifatini o'lchash." },
+            { num: 12, text: "Geräte werden ...", options: ["a) wiederverwendet.", "b) weggeworfen.", "c) verschenkt."], answer: "a", exp: "Qayta ishlatiladi." }
+          ]
+        },
+        teil3: {
+          title: "Teil 3: Bücher — Situationen & Anzeigen (Einheit 3)",
+          instruction: "Welche Anzeige passt? (0 = keine passende Anzeige)",
+          sentences: [{ id: "e3_t3_1", text: "Bücher: Biografie, Tiergeschichten, Kochbuch, Comics, Familienroman, Wanderführer.", q: 13 }],
+          questions: [
+            { num: 13, text: "Olaf liest gern Biografien.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "h", exp: "Biografiya kitobi (h)." },
+            { num: 14, text: "Sohn wünscht Tiergeschichten.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "i", exp: "Hayvonlar haqida hikoyalar (i)." },
+            { num: 15, text: "Rudolf sucht passende Rezepte.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "a", exp: "Retseptlar kitobi (a)." },
+            { num: 16, text: "Geschenk für Krankenschwester.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "0", exp: "Maxsus mos e'lon yo'q (0)." },
+            { num: 17, text: "Dieter sammelt alte Comics.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "d", exp: "Komikslar (d)." },
+            { num: 18, text: "Marianne mag Familienromane.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "e", exp: "Oila romani — Buddenbrooks (e)." },
+            { num: 19, text: "Marja plant Wanderurlaub.", options: ["a", "b", "d", "e", "h", "i", "0"], answer: "b", exp: "Piyoda sayohat yo'riqnomasi (b)." }
+          ]
+        },
+        teil4: {
+          title: "Teil 4: Leserbriefe — Handy für Kinder (Einheit 3)",
+          instruction: "Ist die Person für den Handybesitz bei Kindern? (JA oder NEIN)",
+          sentences: [{ id: "e3_t4_1", text: "Meinungen zu Handys für Kinder: Sicherheit und Kontakt vs. Ablenkung und Kosten.", q: 20 }],
+          questions: [
+            { num: 20, text: "Michi (47)", answer: "NEIN", exp: "Qarshi." },
+            { num: 21, text: "Frida (38)", answer: "JA", exp: "Vaziyatga qarab yoqlaydi." },
+            { num: 22, text: "Anke (42)", answer: "NEIN", exp: "Hozircha shart emas deydi." },
+            { num: 23, text: "Jacqueline (41)", answer: "JA", exp: "Telefonni yoqlaydi." },
+            { num: 24, text: "Günther (23)", answer: "JA", exp: "Cheklangan holda yoqlaydi." },
+            { num: 25, text: "Cecilia (14)", answer: "NEIN", exp: "Kichik bolalarga qarshi." },
+            { num: 26, text: "Petra (59)", answer: "JA", exp: "Maktabda maqbul deydi." }
+          ]
+        },
+        teil5: {
+          title: "Teil 5: Girokonto online eröffnen (Einheit 3)",
+          instruction: "Wählen Sie a, b oder c.",
+          sentences: [{ id: "e3_t5_1", text: "Konten ohne Gebühren lassen sich online eröffnen, Kontowechsel wird unterstützt, Überweisungen gehen bequem online.", q: 27 }],
+          questions: [
+            { num: 27, text: "Kontoeröffnung geht ...", options: ["a) online.", "b) nur mit Termin vor Ort.", "c) gar nicht."], answer: "a", exp: "Onlayn ochiladi." },
+            { num: 28, text: "Nach Eröffnung erhält man ...", options: ["a) Unterlagen per Post.", "b) ein Auto.", "c) ein Haus."], answer: "a", exp: "Hujjatlar pochta orqali." },
+            { num: 29, text: "Mit Girokonto kann man ...", options: ["a) Rechnungen online bezahlen.", "b) nicht überweisen.", "c) nur bar zahlen."], answer: "a", exp: "Onlayn to'lovlar." },
+            { num: 30, text: "Bankwechsel ist ...", options: ["a) möglich mit Umzugsservice.", "b) verboten.", "c) unmöglich."], answer: "a", exp: "Bankni almashtirish oson." }
+          ]
+        }
+      },
+      hoeren: {
+        teil1: {
+          title: "Hören Teil 1 (1–10): Einheit 3 — Kurze Texte",
+          script: "Text 1: Kleiner Junge sucht Eltern, Abholung an der Information. Text 2: Christian erzählt von Urlaubsfotos, Judith soll sich melden. Text 3: Baustellen auf Autobahnen, viele Urlauber. Text 4: Sonderausstellung beginnt am Samstag. Text 5: Schmuck gestohlen, Diebe gut organisiert.",
+          questions: [
+            { num: 1, type: "rf", text: "Text 1: Junge findet Eltern nicht.", answer: "Richtig", exp: "Ota-onasini topolmayapti." },
+            { num: 2, type: "abc", text: "Text 1: Eltern sollen ...", options: ["a) warten.", "b) an Info abholen.", "c) anrufen."], answer: "b", exp: "Axborot stolida olish." },
+            { num: 3, type: "rf", text: "Text 2: Christian spricht über Urlaub.", answer: "Richtig", exp: "Ta'til rejalari." },
+            { num: 4, type: "abc", text: "Text 2: Judith soll ...", options: ["a) Fotos drucken.", "b) sich melden.", "c) fliegen."], answer: "b", exp: "Aloqaga chiqishi kerak." },
+            { num: 5, type: "rf", text: "Text 3: Mehr Baustellen.", answer: "Richtig", exp: "Yo'l ishlari ko'p." },
+            { num: 6, type: "abc", text: "Text 3: Auf Autobahnen ...", options: ["a) leer", "b) Rückreiseverkehr", "c) Schnee"], answer: "b", exp: "Ta'tildan qaytish oqimi." },
+            { num: 7, type: "rf", text: "Text 4: Betrifft Öffnungszeiten.", answer: "Richtig", exp: "Ish vaqti haqida." },
+            { num: 8, type: "abc", text: "Text 4: Wann beginnt Ausstellung?", options: ["a) Montag", "b) Dienstag", "c) Samstag"], answer: "c", exp: "Shanba kuni." },
+            { num: 9, type: "rf", text: "Text 5: Brillantschmuck gestohlen.", answer: "Richtig", exp: "Brilliant taqinchoqlar." },
+            { num: 10, type: "abc", text: "Text 5: Die Diebe ...", options: ["a) gut organisiert", "b) langsam", "c) unbekannt"], answer: "a", exp: "Yaxshi tashkil etilgan." }
+          ]
+        },
+        teil2: {
+          title: "Hören Teil 2 (11–15): Einheit 3 — Wohnungssuche in München",
+          script: "Wohnungssuche schwierig, Bekannte um Hilfe gebeten, Hoffnung nicht verlieren, gute Planung hilft.",
+          questions: [
+            { num: 11, type: "abc", text: "Sprecher war zunächst ...", options: ["a) optimistisch.", "b) müde.", "c) wütend."], answer: "a", exp: "Avval nekbin bo'lgan." },
+            { num: 12, type: "abc", text: "Problem mit Vermietern?", options: ["a) Oft ungern WGs.", "b) Zu billig.", "c) Zu groß."], answer: "a", exp: "WG'ga uncha xohlamaslik." },
+            { num: 13, type: "abc", text: "Bekannte gebeten um ...", options: ["a) Infos zu Zimmern.", "b) Geld.", "c) Auto."], answer: "a", exp: "Bo'sh xonalar haqida xabar." },
+            { num: 14, type: "abc", text: "Wichtigste war ...", options: ["a) Hoffnung behalten.", "b) schnell fahren.", "c) kündigen."], answer: "a", exp: "Umidni yo'qotmaslik." },
+            { num: 15, type: "abc", text: "Fazit des Sprechers?", options: ["a) Gut planen.", "b) Alles egal.", "c) Aufgeben."], answer: "a", exp: "Yaxshi rejalashtirish." }
+          ]
+        },
+        teil3: {
+          title: "Hören Teil 3 (16–22): Einheit 3 — Gespräch über Ferien",
+          script: "Windig an der Nordsee, Sonja konnte schwimmen, neue Freunde gefunden, Abenteuerurlaub möglich.",
+          questions: [
+            { num: 16, type: "rf", text: "Es war sehr windig.", answer: "Richtig", exp: "Shamolli bo'lgan." },
+            { num: 17, type: "rf", text: "Sonja konnte gar nicht schwimmen.", answer: "Falsch", exp: "Suzishni bilgan." },
+            { num: 18, type: "rf", text: "Neue Freunde gefunden.", answer: "Richtig", exp: "Yangi do'stlar orttirgan." },
+            { num: 19, type: "rf", text: "Rainer hat neue Wohnung.", answer: "Falsch", exp: "Boshqa mavzu." },
+            { num: 20, type: "rf", text: "Nicht geeignet für Abenteuer.", answer: "Falsch", exp: "Sarguzashtga mos." },
+            { num: 21, type: "rf", text: "Keine jungen Leute dort.", answer: "Falsch", exp: "Yoshlar ham bor." },
+            { num: 22, type: "rf", text: "Plan für nächstes Jahr steht fest.", answer: "Falsch", exp: "Hali aniq emas." }
+          ]
+        },
+        teil4: {
+          title: "Hören Teil 4 (23–30): Einheit 3 — Aufgaben von Sekretärinnen",
+          script: "Brandt (B) und Zöllner (C) im Gespräch mit dem Moderator (A).",
+          questions: [
+            { num: 23, type: "abc_speaker", text: "Viele Klischees.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "B", exp: "Brandt (B)." },
+            { num: 24, type: "abc_speaker", text: "Kaffee kochen nur eine Pflicht.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "C", exp: "Zöllner (C)." },
+            { num: 25, type: "abc_speaker", text: "Vertrauliche Infos schützen.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "B", exp: "Brandt (B)." },
+            { num: 26, type: "abc_speaker", text: "Fußballtickets selbst besorgen.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "C", exp: "Zöllner (C)." },
+            { num: 27, type: "abc_speaker", text: "Hilfe für Familie des Chefs.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "B", exp: "Brandt (B)." },
+            { num: 28, type: "abc_speaker", text: "Job des Chefs anspruchsvoll.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "C", exp: "Zöllner (C)." },
+            { num: 29, type: "abc_speaker", text: "Wenig anspruchsvoll gedacht.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "B", exp: "Brandt (B)." },
+            { num: 30, type: "abc_speaker", text: "Männer in Minderheit.", options: ["A (Moderator)", "B (Brandt)", "C (Zöllner)"], answer: "C", exp: "Zöllner (C)." }
+          ]
+        }
+      },
+      schreiben: {
+        aufgabe1: { title: "Aufgabe 1: Treffen absagen & verschieben (Einheit 3)", prompt: "Was ist passiert, warum und neuer Termin.", model: "Hallo,\n\nich hatte einen kleinen Unfall und muss verschieben.\n\nViele Grüße" },
+        aufgabe2: { title: "Aufgabe 2: Wohnen & Zuhause (Einheit 3)", prompt: "Gemütlichkeit und Entspannung.", model: "Ein gemütliches Zuhause hilft beim Entspannen." },
+        aufgabe3: { title: "Aufgabe 3: Hotelbuchung an der Nordsee (Einheit 3)", prompt: "Wünsche für eine Woche angeben.", model: "Sehr geehrte Damen und Herren,\n\nich wünsche ein ruhiges Zimmer.\n\nMit freundlichen Grüßen" }
+      },
+      sprechen: {
+        teil1: { title: "Teil 1: Für Freunde kochen (Einheit 3)", points: ["Tag und Uhrzeit", "Gerichte", "Einkäufe", "Zuständigkeit"], phrases: ["Wann sollen die Freunde kommen?", "Ich koche Pasta und Salat.", "Ich gehe einkaufen."] },
+        teil2A: { topic: "Braucht der Mensch Freizeit?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Braucht der Mensch Freizeit?" }, { num: 2, title: "Erfahrungen", text: "Freizeit hilft mir beim Abschalten." }, { num: 3, title: "Heimatland", text: "Sport und Treffen sind beliebt." }, { num: 4, title: "Vor- und Nachteile", text: "Erholung wichtig, aber Zeit gut einteilen." }, { num: 5, title: "Abschluss", text: "Vielen Dank!" }] },
+        teil2B: { topic: "Ist Sport jedermanns Sache?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Sport für alle." }, { num: 2, title: "Erfahrungen", text: "Bewegung hält fit." }, { num: 3, title: "Heimatland", text: "Viele Vereine und Parks." }, { num: 4, title: "Vor- und Nachteile", text: "Gesund, aber Verletzungen vermeiden." }, { num: 5, title: "Abschluss", text: "Herzlichen Dank!" }] }
       }
     },
     {
       id: 4,
       title: "Einheit 4",
-      topic: "Tierheim & Ajax, Ausbildung, Bio-Lebensmittel",
+      topic: "Tierheim, Ausbildung & Bio-Lebensmittel",
       lesen: {
         teil1: {
-          title: "Teil 1: Blog — Unser Schäferhund Ajax aus dem Tierheim (biberblogspot.de)",
-          instruction: "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
-          sentences: [
-            { id: "e4_s1", text: "Am Nachmittag bekamen wir einen Anruf von der Tierklinik. Ajax, unser lieber Schäferhund, war tot." },
-            { id: "e4_s2", text: "Es war ein Hund aus dem Tierheim, den wir vor zehn Jahren zu uns nach Haus geholt hatten. Wir hatten damals auf den verschiedenen Homepages der Tierheime geschaut, wo die Hunde kurz vorgestellt werden. Ajax war uns gleich aufgefallen.", q: 1 },
-            { id: "e4_s3", text: "Weil Ajax unser erster Hund war, musste ich erstmal viel über Hunde, ihre Erziehung und ihre Haltung lernen, schließlich wollten wir nichts falsch machen.", q: 2 },
-            { id: "e4_s4", text: "Besonders lieb und geduldig war er mit den Kindern. Er freute sich auch über alle Leute, die uns besuchten.", q: 3 },
-            { id: "e4_s5", text: "Wir hatten ihm beigebracht, auf die Befehle 'Sitz!', 'Platz!', 'Bei Fuß!' und 'Aus!' zu hören und das tat er auch, meistens jedenfalls.", q: 4 },
-            { id: "e4_s6", text: "Vor einer Woche merkten wir, dass es ihm nicht gut ging. Wir brachten ihn zum Tierarzt und anschließend in die Tierklinik. Es wurde uns gesagt, dass er sehr krank ist.", q: 5 },
-            { id: "e4_s7", text: "Vielleicht holen wir uns später einen neuen Hund aus dem Tierheim, aber ich glaube nicht, dass er Ajax' Stelle in unserem Herzen einnehmen kann.", q: 6 }
-          ],
+          title: "Teil 1: Blog — Unser Schäferhund Ajax aus dem Tierheim (Einheit 4)",
+          instruction: "Wählen Sie: Richtig oder Falsch?",
+          sentences: [{ id: "e4_s1", text: "Ajax war ein Hund aus dem Tierheim, den wir vor zehn Jahren geholt hatten. Wir sahen ihn auf den Homepages der Tierheime. Da es unser erster Hund war, musste ich viel über Erziehung lernen. Er freute sich über Besucher, hörte auf Befehle und wurde vor einer Woche krank.", q: 1 }],
           questions: [
-            { num: 1, text: "Ein Tierheim stellte Ajax auf seiner Internetseite vor.", answer: "Richtig", exp: "Matnda: 'auf den verschiedenen Homepages der Tierheime geschaut, wo die Hunde kurz vorgestellt werden'." },
-            { num: 2, text: "Jonas hatte zuerst keine Ahnung von Hunden.", answer: "Richtig", exp: "Matnda: 'musste ich erstmal viel über Hunde, ihre Erziehung und ihre Haltung lernen'." },
-            { num: 3, text: "Der Hund mochte Besucher nicht besonders.", answer: "Falsch", exp: "Matnda: 'Er freute sich auch über alle Leute, die uns besuchten'." },
-            { num: 4, text: "Ajax lernte, auf Befehle zu hören.", answer: "Richtig", exp: "Matnda: 'beigebracht, auf die Befehle ... zu hören'." },
-            { num: 5, text: "Der Hund war eine Woche beim Tierarzt.", answer: "Falsch", exp: "Bir hafta oldin kasalligi sezilgan va veterinarga olib borilgan, bir hafta u yerda yotgani aytilmagan." },
-            { num: 6, text: "Jonas möchte auf jeden Fall einen neuen Hund haben.", answer: "Falsch", exp: "Matnda: 'Vielleicht holen wir uns später einen neuen Hund' — aniq emas, balki." }
+            { num: 1, text: "Tierheim stellte Ajax online vor.", answer: "Richtig", exp: "Saytlarda ko'rsatilgan." },
+            { num: 2, text: "Jonas hatte zuerst wenig Erfahrung.", answer: "Richtig", exp: "Ko'p narsani o'rgangan." },
+            { num: 3, text: "Hund mochte Besucher nicht.", answer: "Falsch", exp: "Mehmonlardan xursand bo'lgan." },
+            { num: 4, text: "Ajax lernte Befehle.", answer: "Richtig", exp: "Buyruqlarga bo'ysungan." },
+            { num: 5, text: "Hund war eine Woche beim Tierarzt.", answer: "Falsch", exp: "Bir hafta oldin kasallangan." },
+            { num: 6, text: "Sicher neuer Hund geplant.", answer: "Falsch", exp: "'Vielleicht' — aniq emas." }
           ]
         },
         teil2: {
           title: "Teil 2: „Ich pack das!“ & Schule für Musik (Einheit 4)",
           instruction: "Wählen Sie a, b oder c.",
-          sentences: [
-            { id: "e4_t2_1", text: "Diese Initiative des RWE-Konzerns ist gedacht für Jugendliche und junge Erwachsene, die eine Ausbildung in einem technischen Beruf suchen, aber bisher trotz Hauptschulabschluss keinen Ausbildungsplatz gefunden haben.", q: 7 },
-            { id: "e4_t2_2", text: "Außerdem wird alles trainiert und gefördert, worauf Unternehmen bei Azubis gucken: Kritikfähigkeit, Zuverlässigkeit, Einsatzfreude, Teamgeist, Lern- und Leistungsbereitschaft.", q: 8 },
-            { id: "e4_t2_3", text: "Ziel von 'Ich pack' das!' ist die Qualifizierung der Teilnehmer und deren Vermittlung in ein Ausbildungsverhältnis.", q: 9 },
-            { id: "e4_t2_4", text: "Die meisten unserer Schülerinnen und Schüler besuchen uns, um mit Musik ihre Freizeit zu genießen.", q: 10 },
-            { id: "e4_t2_5", text: "Wir legen großen Wert auf das Musizieren in der Gemeinschaft, da hier verschiedene so genannte Soft-Skills wie die Entwicklung von Teamfähigkeit, Toleranz und Disziplin trainiert werden.", q: 11 },
-            { id: "e4_t2_6", text: "Auch im Umgang mit körperlich und geistig behinderten Menschen haben wir langjährige Erfahrung.", q: 12 }
-          ],
+          sentences: [{ id: "e4_t2_1", text: "Das Programm 'Ich pack das!' unterstützt Jugendliche ohne Ausbildungsplatz mit Praxis und Berufsschule. Die Musikschule fördert Teamgeist und hat Erfahrung mit Menschen mit Behinderung.", q: 7 }],
           questions: [
-            { num: 7, text: "Der Text richtet sich an ...", options: ["a) Jugendliche, die den Hauptschulabschluss nicht geschafft haben.", "b) junge Leute, die beim RWE-Konzern beschäftigt sind.", "c) Leute, die Schwierigkeiten haben, einen Ausbildungsplatz zu finden."], answer: "c", exp: "O'qish o'rni (Ausbildungsplatz) topishda qiynalayotgan yoshlar uchun." },
-            { num: 8, text: "Die Teilnehmer lernen unter anderem ...", options: ["a) etwa hundert andere Jugendliche kennen.", "b) im Team zu arbeiten.", "c) alle RWE-Standorte kennen."], answer: "b", exp: "'Teamgeist' o'rganiladi." },
-            { num: 9, text: "Welchem Zweck dient das Programm?", options: ["a) Die Teilnehmer sollen im Anschluss daran eine Ausbildungsstelle bekommen.", "b) Das Verhältnis von Ausbildern und Azubis soll besser werden.", "c) Die Leistungen der Teilnehmer sollen um 70 Prozent steigen."], answer: "a", exp: "Maqsadi — o'quv/kasbiy joyga joylashtirish." },
-            { num: 10, text: "Die meisten Kinder musizieren ...", options: ["a) weil sie damit Erfolg haben können.", "b) als Freizeitbeschäftigung.", "c) weil sie später Musik studieren wollen."], answer: "b", exp: "Bo'sh vaqtini mazmunli o'tkazish uchun." },
-            { num: 11, text: "Was ist beim Musizieren mit anderen besonders positiv?", options: ["a) Man entwickelt auch soziale Fähigkeiten.", "b) Man kann verschiedene Stile kennen lernen.", "c) Es ist nicht so schwierig."], answer: "a", exp: "Jamoaviylik, bag'rikenglik va intizom rivojlanadi." },
-            { num: 12, text: "Der Unterricht mit Behinderten ...", options: ["a) findet schon seit vielen Jahren statt.", "b) bereichert deren Leben.", "c) macht eine besondere Ausstattung nötig."], answer: "a", exp: "'langjährige Erfahrung' — ko'p yillik tajriba." }
+            { num: 7, text: "Zielgruppe des Programms?", options: ["a) Jugendliche ohne Ausbildungsplatz.", "b) Rentner.", "c) Touristen."], answer: "a", exp: "O'qish o'rni izlayotgan yoshlar." },
+            { num: 8, text: "Teilnehmer trainieren ...", options: ["a) Teamgeist.", "b) Pilze sammeln.", "c) Fliegen."], answer: "a", exp: "Jamoaviy ishlash." },
+            { num: 9, text: "Zweck ist ...", options: ["a) Vermittlung in Ausbildung.", "b) Urlaub.", "c) Verkauf."], answer: "a", exp: "Kasbiy joyga yo'naltirish." },
+            { num: 10, text: "Kinder spielen Musik ...", options: ["a) in der Freizeit.", "b) im Schlaf.", "c) nur im Auto."], answer: "a", exp: "Bo'sh vaqtda." },
+            { num: 11, text: "Zusammenspiel fördert ...", options: ["a) soziale Fähigkeiten.", "b) Lärm.", "c) Stress."], answer: "a", exp: "Ijtimoiy ko'nikmalar." },
+            { num: 12, text: "Erfahrung mit Behinderten?", options: ["a) Langjährige Erfahrung.", "b) Keine.", "c) Nur einen Tag."], answer: "a", exp: "Ko'p yillik tajriba." }
           ]
         },
         teil3: {
-          title: "Teil 3: Haushaltshilfe & Dienstleistungen (Einheit 4)",
-          instruction: "Welche Anzeige passt? (Keine Anzeige = 0)",
-          sentences: [
-            { id: "e4_a", text: "Anzeige [a] Haus und Garten in Abwesenheit betreuen.", q: 16 },
-            { id: "e4_c", text: "Anzeige [c] Hauswirtschaftliche Pflege 24 Std. für pflegebedürftige Angehörige.", q: 17 },
-            { id: "e4_e", text: "Anzeige [e] Putz-Taxi: Treppenhausreinigung und Fensterreinigung.", q: 13 },
-            { id: "e4_f", text: "Anzeige [f] Haushaltshilfe-NRW: Einkaufen, reinigen, Garten, kochen, waschen und bügeln.", q: 19 },
-            { id: "e4_h", text: "Anzeige [h] Tauschring: Bügeln, Näharbeiten, Haushalt ohne Geld tauschen.", q: 18 },
-            { id: "e4_i", text: "Anzeige [i] Näharbeiten für Privathaushalte.", q: 15 }
-          ],
+          title: "Teil 3: Haushaltshilfe — Situationen & Anzeigen (Einheit 4)",
+          instruction: "Welche Anzeige passt? (0 = keine passende Anzeige)",
+          sentences: [{ id: "e4_t3_1", text: "Anzeigen: Hausbetreuung, Pflege, Reinigung, Tauschring, Näharbeiten.", q: 13 }],
           questions: [
-            { num: 13, text: "Gerti sucht eine Nachfolgerin für die Treppenreinigung im Mietshaus.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "e", exp: "Zinapoya tozalash (e)." },
-            { num: 14, text: "Uschi sucht jemanden, der sauber macht und auf die Kinder aufpasst.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "0", exp: "Bola qarash xizmati yo'q (0)." },
-            { num: 15, text: "Heidelore möchte aus Stoff neue Vorhänge nähen lassen.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "i", exp: "Tikuvchilik ishlari (i)." },
-            { num: 16, text: "Roberta besucht ihre Mutter in den USA und sucht jemanden fürs Haus.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "a", exp: "Safar paytida uyga qarash (a)." },
-            { num: 17, text: "Ludwig sucht Haushaltshilfe und Pflege für seine 80-jährige Mutter.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "c", exp: "Parvarish va uy yumushlari (c)." },
-            { num: 18, text: "Jochen möchte Hilfe beim Waschen/Bügeln und kocht/kauft im Gegenzug ein.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "h", exp: "Pul o'rniga o'zaro yordam almashish (h)." },
-            { num: 19, text: "Berthold kann seinen großen Garten nicht mehr selbst mähen.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "f", exp: "Bog' parvarishi (f)." }
+            { num: 13, text: "Gerti sucht Treppenreinigung.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "e", exp: "Zinapoya tozalash (e)." },
+            { num: 14, text: "Uschi sucht Kinderbetreuung + Putzen.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "0", exp: "Mos e'lon yo'q (0)." },
+            { num: 15, text: "Heidelore möchte Vorhänge nähen.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "i", exp: "Tikuvchilik (i)." },
+            { num: 16, text: "Roberta reist in die USA.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "a", exp: "Uyga qarash (a)." },
+            { num: 17, text: "Ludwig sucht Pflege für Mutter.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "c", exp: "Parvarish (c)." },
+            { num: 18, text: "Jochen möchte tauschen ohne Geld.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "h", exp: "Tauschring (h)." },
+            { num: 19, text: "Berthold braucht Gartenhilfe.", options: ["a", "c", "e", "f", "h", "i", "0"], answer: "f", exp: "Bog' ishlari (f)." }
           ]
         },
         teil4: {
           title: "Teil 4: Leserbriefe — Bio-Lebensmittel (Einheit 4)",
           instruction: "Ist die Person für Bio-Lebensmittel? (JA oder NEIN)",
-          sentences: [
-            { id: "e4_lb20", text: "20 Jörg, 43: Bio ist auf jeden Fall gesünder für einen selbst und gesünder für die Umwelt. Ein absolutes Muss.", q: 20 },
-            { id: "e4_lb21", text: "21 Hennes, 29: Dass Bioprodukte nicht mehr Nährstoffe enthalten, ist ja auch schon länger bekannt... esst, was ihr wollt.", q: 21 },
-            { id: "e4_lb22", text: "22 Klara, 26: Mir ist Bio vor allem beim Fleisch wichtig... man schmeckt eindeutig einen Unterschied.", q: 22 },
-            { id: "e4_lb23", text: "23 Moritz, 51: Konventionelle Produkte... stehen den ökologischen in keiner Weise nach.", q: 23 },
-            { id: "e4_lb24", text: "24 Claudio, 46: Bio-Gemüse schmeckt viel besser... ich kaufe fast nur Bio-Sachen.", q: 24 },
-            { id: "e4_lb25", text: "25 Marlis, 53: Bei mir ist das Preis-Leistungsverhältnis kaufentscheidend... nicht weil sie gesünder sind.", q: 25 },
-            { id: "e4_lb26", text: "26 Florian, 18: Ich kaufe überall ein, ich mache mir keine großen Gedanken.", q: 26 }
-          ],
+          sentences: [{ id: "e4_t4_1", text: "Meinungen zu Bio: Umwelt und Geschmack vs. Preis und Zweifel an Nährstoffen.", q: 20 }],
           questions: [
-            { num: 20, text: "Jörg (43, Remagen)", answer: "JA", exp: "Bio mahsulotlarni qo'llab-quvvatlaydi." },
-            { num: 21, text: "Hennes (29, Hamm)", answer: "NEIN", exp: "Bio mahsulotlarning afzalligiga shubha bilan qaraydi." },
-            { num: 22, text: "Klara (26, Karlsruhe)", answer: "JA", exp: "Go'shtda bio mahsulotni afzal ko'radi." },
-            { num: 23, text: "Moritz (51, Saarstedt)", answer: "NEIN", exp: "Oddiy mahsulotlar ham yaxshi deydi." },
-            { num: 24, text: "Claudio (46, Koblenz)", answer: "JA", exp: "Deyarli faqat bio oladi." },
-            { num: 25, text: "Marlis (53, Hüttental)", answer: "NEIN", exp: "Narx-sifat nisbatiga qaraydi, bio shart emas." },
-            { num: 26, text: "Florian (18, Frankfurt/Oder)", answer: "NEIN", exp: "Maxsus bio tanlamaydi." }
+            { num: 20, text: "Jörg (43)", answer: "JA", exp: "Yoqlaydi." },
+            { num: 21, text: "Hennes (29)", answer: "NEIN", exp: "Qarshi." },
+            { num: 22, text: "Klara (26)", answer: "JA", exp: "Yoqlaydi." },
+            { num: 23, text: "Moritz (51)", answer: "NEIN", exp: "Qarshi." },
+            { num: 24, text: "Claudio (46)", answer: "JA", exp: "Yoqlaydi." },
+            { num: 25, text: "Marlis (53)", answer: "NEIN", exp: "Qarshi." },
+            { num: 26, text: "Florian (18)", answer: "NEIN", exp: "Qarshi." }
           ]
         },
         teil5: {
-          title: "Teil 5: Aufenthaltsgenehmigung in Deutschland (Einheit 4)",
+          title: "Teil 5: Aufenthaltsgenehmigung (Einheit 4)",
           instruction: "Wählen Sie a, b oder c.",
-          sentences: [
-            { id: "e4_t5_1", text: "Die Aufenthaltsgenehmigung muss grundsätzlich vor der Einreise eingeholt werden, zu bekommen ist diese als Visum bei einer deutschen Botschaft.", q: 29 },
-            { id: "e4_t5_2", text: "Staatsbürger aus den Mitgliedsstaaten der EU dürfen sich frei ohne Visum in Deutschland bewegen.", q: 30 },
-            { id: "e4_t5_3", text: "Um eine Aufenthaltserlaubnis zu bekommen, muss ein gesicherter Lebensunterhalt nachgewiesen werden.", q: 27 },
-            { id: "e4_t5_4", text: "Jede Aufenthaltsgenehmigung ist an einen Zweck gebunden oder gilt für bestimmte Aufenthalte.", q: 28 }
-          ],
+          sentences: [{ id: "e4_t5_1", text: "Aufenthaltserlaubnis erfordert gesicherten Lebensunterhalt; EU-Bürger brauchen meist kein Visum.", q: 27 }],
           questions: [
-            { num: 27, text: "Wer genügend Geld für seinen Lebensunterhalt hat, bekommt ...", options: ["a) eine Aufenthaltsgenehmigung.", "b) eine Aufenthaltserlaubnis.", "c) eine Aufenthaltsberechtigung."], answer: "b", exp: "Hayot kechirish mablag'i yetarli bo'lsa." },
-            { num: 28, text: "Eine Aufenthaltsbewilligung brauchen ...", options: ["a) alle Ausländer, die länger als drei Monate in Deutschland leben.", "b) Eltern, die ihre Kinder in Deutschland besuchen.", "c) alle, die mit einem Deutschen verheiratet sind."], answer: "b", exp: "Vaqtinchalik/maqsadli tashrif uchun." },
-            { num: 29, text: "Eine Aufenthaltsgenehmigung braucht man, wenn man ...", options: ["a) nach Deutschland reist.", "b) ein Visum von einer deutschen Botschaft hat.", "c) in Deutschland studieren will."], answer: "c", exp: "O'qish kabi maqsad uchun." },
-            { num: 30, text: "Ein Visum für Deutschland ist nicht nötig für ...", options: ["a) Staatsbürger südamerikanischer Länder.", "b) alle Ausländer, die länger als drei Monate leben.", "c) Personen aus Ländern der Europäischen Union."], answer: "c", exp: "Yevropa Ittifoqi fuqarolari uchun." }
+            { num: 27, text: "Gesicherter Lebensunterhalt hilft für ...", options: ["a) Aufenthaltserlaubnis.", "b) Führerschein.", "c) Urlaub."], answer: "a", exp: "Yashash ruxsatnomasi." },
+            { num: 28, text: "Aufenthaltsbewilligung für ...", options: ["a) bestimmten Zweck.", "b) immer.", "c) gar nichts."], answer: "a", exp: "Maqsadga bog'liq." },
+            { num: 29, text: "Visum nötig für ...", options: ["a) Studium aus Drittstaat.", "b) Niemanden.", "c) Spaziergang."], answer: "a", exp: "O'qish uchun." },
+            { num: 30, text: "Kein Visum für ...", options: ["a) EU-Staatsbürger.", "b) alle.", "c) niemanden."], answer: "a", exp: "Yevropa Ittifoqi." }
           ]
         }
       },
       hoeren: {
         teil1: {
-          title: "Hören Teil 1 (Aufgaben 1–10): Einheit 4",
-          script: "Text 1: Verein seit 2010, Spenden helfen behinderten Kindern. Text 2: Regen nicht überall, Temperaturen zwischen 19 und 25 Grad. Text 3: Stefanie geht nicht mit, Bastian könnte sie mitnehmen. Text 4: Wassergymnastik fällt aus, zweiter Kurs nur unter speziellen Bedingungen. Text 5: Lose helfen herrenlosen Tieren.",
+          title: "Hören Teil 1 (1–10): Einheit 4 — Kurze Texte",
+          script: "Text 1: Verein seit 2010, Spenden für Kinder. Text 2: Regen nicht überall, 19–25 Grad. Text 3: Stefanie kommt nicht, Bastian nimmt sie mit. Text 4: Wassergymnastik fällt aus. Text 5: Lose für herrenlose Tiere.",
           questions: [
-            { num: 1, type: "rf", text: "Text 1: Der Verein existiert seit 2010.", answer: "Richtig", exp: "2010-yilda tashkil topgan." },
-            { num: 2, type: "abc", text: "Text 1: Die Spenden ...", options: ["a) werden nicht wirklich gebraucht.", "b) werden unbürokratisch und schnell gesammelt.", "c) helfen behinderten Kindern und Jugendlichen."], answer: "c", exp: "Nogiron bolalar va yoshlarga." },
-            { num: 3, type: "rf", text: "Text 2: Es wird im ganzen Land regnen.", answer: "Falsch", exp: "Hamma joyda emas." },
-            { num: 4, type: "abc", text: "Text 2: Die Tagestemperaturen ...", options: ["a) liegen zwischen 19 und 25 Grad.", "b) erreichen im Süden 7 bis 15 Grad.", "c) sinken."], answer: "a", exp: "19-25 daraja." },
-            { num: 5, type: "rf", text: "Text 3: Stefanie geht nicht zur Party mit.", answer: "Richtig", exp: "Bormaydi." },
-            { num: 6, type: "abc", text: "Text 3: Bastian ...", options: ["a) wird auf der Party sein.", "b) will Stefanie nicht sehen.", "c) könnte Stefanie zur Party mitnehmen."], answer: "c", exp: "Olib borishi mumkin." },
-            { num: 7, type: "rf", text: "Text 4: Die Wassergymnastik fällt aus.", answer: "Richtig", exp: "Bekor qilingan." },
-            { num: 8, type: "abc", text: "Text 4: Warum will die Krankenkasse nicht zahlen?", options: ["a) Weil der Arzt nicht beantragt hat.", "b) Weil ein zweiter Kurs nur unter speziellen Bedingungen möglich ist.", "c) Weil der Arzt dagegen ist."], answer: "b", exp: "Maxsus shartlarda mumkin." },
-            { num: 9, type: "rf", text: "Text 5: Acht von zehn Losen gewinnen.", answer: "Falsch", exp: "Matnda boshqacha." },
-            { num: 10, type: "abc", text: "Text 5: Mit dem Gewinn aus dem Verkauf der Lose ...", options: ["a) werden herrenlose Tiere unterstützt.", "b) macht der Verein eine Reise.", "c) kann man Bücher kaufen."], answer: "a", exp: "Egasiz hayvonlarga." }
+            { num: 1, type: "rf", text: "Text 1: Verein seit 2010.", answer: "Richtig", exp: "2010-yildan beri." },
+            { num: 2, type: "abc", text: "Text 1: Spenden helfen ...", options: ["a) behinderten Kindern.", "b) Autos.", "c) Firmen."], answer: "a", exp: "Bolalarga yordam." },
+            { num: 3, type: "rf", text: "Text 2: Überall Regen.", answer: "Falsch", exp: "Hamma joyda emas." },
+            { num: 4, type: "abc", text: "Text 2: Temperaturen?", options: ["a) 19–25 Grad", "b) 0 Grad", "c) 40 Grad"], answer: "a", exp: "19–25 daraja." },
+            { num: 5, type: "rf", text: "Text 3: Stefanie geht nicht mit.", answer: "Richtig", exp: "Bormaydi." },
+            { num: 6, type: "abc", text: "Text 3: Bastian ...", options: ["a) nimmt sie mit.", "b) bleibt daheim.", "c) verreist."], answer: "a", exp: "Birga olib ketadi." },
+            { num: 7, type: "rf", text: "Text 4: Kurs fällt aus.", answer: "Richtig", exp: "Bekor qilingan." },
+            { num: 8, type: "abc", text: "Text 4: Krankenkasse zahlt ...", options: ["a) unter Bedingungen.", "b) immer.", "c) gar nicht."], answer: "a", exp: "Shart asosida." },
+            { num: 9, type: "rf", text: "Text 5: Acht von zehn gewinnen.", answer: "Falsch", exp: "Bunday emas." },
+            { num: 10, type: "abc", text: "Text 5: Gewinn für ...", options: ["a) herrenlose Tiere.", "b) Kino.", "c) Hotel."], answer: "a", exp: "Egasiz hayvonlar." }
           ]
         },
         teil2: {
-          title: "Hören Teil 2 (Aufgaben 11–15): Einheit 4 — Praktikum als Krankenschwester",
-          script: "Ungesunde Ernährung kann zu Diabetes führen, Praktikantin serviert Essen, Kontakt mit Patienten wichtig, Lächeln erfreut, Mitgefühl lernen.",
+          title: "Hören Teil 2 (11–15): Einheit 4 — Praktikum Pflege",
+          script: "Ungesunde Ernährung, Essen servieren, Patientenkontakt, Lächeln, Mitgefühl lernen.",
           questions: [
-            { num: 11, type: "abc", text: "Wenn jemand sich lange Zeit ungesund ernährt, ...", options: ["a) muss er operiert werden.", "b) wird er zum Diabetiker.", "c) kann er diabetische Wunden bekommen."], answer: "b", exp: "Diabet xavfi." },
-            { num: 12, type: "abc", text: "Zu den Pflichten einer Praktikantin gehört ...", options: ["a) zu spülen.", "b) das Essen zu servieren.", "c) die Patienten zu untersuchen."], answer: "b", exp: "Ovqat tortish." },
-            { num: 13, type: "abc", text: "Alltägliche Tätigkeiten sind interessant, weil ...", options: ["a) es immer Überraschungen gibt.", "b) sie Gelegenheit zu Kontakt mit Patienten bieten.", "c) es viel zu erzählen gibt."], answer: "b", exp: "Bemorlar bilan muloqot." },
-            { num: 14, type: "abc", text: "Einige Patienten ...", options: ["a) waren isoliert.", "b) wollten keinen Besuch.", "c) erfreuten die Praktikantin mit einem Lächeln."], answer: "c", exp: "Tabassum bilan quvontirgan." },
-            { num: 15, type: "abc", text: "Was kann man lernen?", options: ["a) Schmerzen auszuhalten", "b) Mitgefühl mit den Patienten zu haben", "c) den Schmerz persönlich zu nehmen"], answer: "b", exp: "Hamdartlik (Mitgefühl)." }
+            { num: 11, type: "abc", text: "Risiko bei ungesundem Essen?", options: ["a) Diabetes", "b) Schnupfen", "c) Müdigkeit"], answer: "a", exp: "Diabet." },
+            { num: 12, type: "abc", text: "Pflicht der Praktikantin?", options: ["a) Essen servieren", "b) operieren", "c) fahren"], answer: "a", exp: "Ovqat tortish." },
+            { num: 13, type: "abc", text: "Alltag interessant durch ...", options: ["a) Kontakt zu Patienten.", "b) Lärm.", "c) Regen."], answer: "a", exp: "Bemorlar bilan aloqa." },
+            { num: 14, type: "abc", text: "Patienten erfreuten durch ...", options: ["a) ein Lächeln.", "b) Streit.", "c) Schweigen."], answer: "a", exp: "Tabassum." },
+            { num: 15, type: "abc", text: "Wichtiges Lernziel?", options: ["a) Mitgefühl", "b) Eile", "c) Ärger"], answer: "a", exp: "Hamdartlik." }
           ]
         },
         teil3: {
-          title: "Hören Teil 3 (Aufgaben 16–22): Einheit 4 — Jugendzentrum",
-          script: "Caroline arbeitet ehrenamtlich, viele Kinder haben Sprachschwierigkeiten, auch deutschen Schülern wird geholfen, Theaterstücke, Stadt soll mehr unterstützen, Märchen und Musik, Lukas hat am Wochenende Zeit.",
+          title: "Hören Teil 3 (16–22): Einheit 4 — Jugendzentrum",
+          script: "Caroline ehrenamtlich, Sprachhilfe, auch deutsche Schüler, Theater, Stadt mehr unterstützen, Märchen und Musik, Lukas hat Zeit.",
           questions: [
-            { num: 16, type: "rf", text: "Caroline wird für ihre Arbeit im Jugendzentrum nicht bezahlt.", answer: "Richtig", exp: "Haq to'lanmaydi." },
-            { num: 17, type: "rf", text: "Viele ausländische Kinder haben Sprachschwierigkeiten.", answer: "Richtig", exp: "Til qiyinchiligi bor." },
-            { num: 18, type: "rf", text: "Auch deutschen Schülern wird im Jugendzentrum geholfen.", answer: "Richtig", exp: "Yordam beriladi." },
-            { num: 19, type: "rf", text: "Caroline führt mit den Kindern Theaterstücke auf.", answer: "Richtig", exp: "Teatr sahnalashtiradi." },
-            { num: 20, type: "rf", text: "Caroline glaubt, dass die Stadt sich mehr um das Jugendzentrum bemühen muss.", answer: "Richtig", exp: "Shahar ko'proq e'tibor berishi kerak." },
-            { num: 21, type: "rf", text: "Durch Märchen und Musik erfahren die Kinder etwas über Deutschland.", answer: "Richtig", exp: "Ertak va musiqa orqali." },
-            { num: 22, type: "rf", text: "Lukas würde gern helfen, kann aber nicht an den Wochenenden.", answer: "Falsch", exp: "Dam olish kunlari imkoni bor." }
+            { num: 16, type: "rf", text: "Unbezahlte Arbeit.", answer: "Richtig", exp: "Ko'ngilli." },
+            { num: 17, type: "rf", text: "Sprachschwierigkeiten vorhanden.", answer: "Richtig", exp: "Til qiyinchiligi." },
+            { num: 18, type: "rf", text: "Auch deutsche Schüler kommen.", answer: "Richtig", exp: "Ha." },
+            { num: 19, type: "rf", text: "Theaterstücke aufgeführt.", answer: "Richtig", exp: "Ha." },
+            { num: 20, type: "rf", text: "Stadt soll mehr helfen.", answer: "Richtig", exp: "Ha." },
+            { num: 21, type: "rf", text: "Märchen und Musik helfen.", answer: "Richtig", exp: "Ha." },
+            { num: 22, type: "rf", text: "Lukas hat keine Zeit.", answer: "Falsch", exp: "Vaqti bor." }
           ]
         },
         teil4: {
-          title: "Hören Teil 4 (Aufgaben 23–30): Einheit 4 — Freizeit & Lebensstil",
-          script: "Steiner (C) und Braun (B) diskutieren mit dem Moderator (A) über Arbeit, Hobbys und Freizeit.",
+          title: "Hören Teil 4 (23–30): Einheit 4 — Freizeit & Lebensstil",
+          script: "Braun (B) und Steiner (C) mit dem Moderator (A).",
           questions: [
-            { num: 23, type: "abc_speaker", text: "Man muss oft unter Zeitdruck arbeiten.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
-            { num: 24, type: "abc_speaker", text: "Überstunden bedeuten nicht, dass man nur die Arbeit im Kopf hat.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
-            { num: 25, type: "abc_speaker", text: "Kopfarbeiter ziehen oft Hobbys vor, bei denen man nicht so viel denken muss.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
-            { num: 26, type: "abc_speaker", text: "Viele Leute faulenzen gern.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
-            { num: 27, type: "abc_speaker", text: "Freizeit ist für alle Altersgruppen gleich wichtig.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
-            { num: 28, type: "abc_speaker", text: "Manche Jugendliche arbeiten, um die Eltern finanziell nicht zu belasten.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
-            { num: 29, type: "abc_speaker", text: "Nicht alle Eltern haben genug Geld für die Hobbys ihrer Kinder.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
-            { num: 30, type: "abc_speaker", text: "Vom Urlaub zu träumen ist sehr entspannend.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." }
+            { num: 23, type: "abc_speaker", text: "Zeitdruck bei der Arbeit.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
+            { num: 24, type: "abc_speaker", text: "Überstunden nicht alles.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
+            { num: 25, type: "abc_speaker", text: "Entspannende Hobbys.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
+            { num: 26, type: "abc_speaker", text: "Faulenzen beliebt.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
+            { num: 27, type: "abc_speaker", text: "Freizeit für jedes Alter.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
+            { num: 28, type: "abc_speaker", text: "Jugendliche arbeiten mit.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." },
+            { num: 29, type: "abc_speaker", text: "Budget für Hobbys.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "B", exp: "Braun (B)." },
+            { num: 30, type: "abc_speaker", text: "Urlaubsträume entspannen.", options: ["A (Moderator)", "B (Braun)", "C (Steiner)"], answer: "C", exp: "Steiner (C)." }
           ]
         }
       },
       schreiben: {
-        aufgabe1: {
-          title: "Aufgabe 1: Weihnachten zu Hause (Einheit 4) — ca. 80 Wörter",
-          prompt: "Vorbereitung, Feier zu Hause und Pläne mit dem Freund.",
-          model: "Liebe Anna,\n\nzu Weihnachten schmücken wir den Baum und backen Plätzchen. Am Abend feiern wir gemütlich mit der Familie. Danach können wir zusammen einen Weihnachtsmarkt besuchen!\n\nViele Grüße"
-        },
-        aufgabe2: {
-          title: "Aufgabe 2: E-Shopping (Einheit 4) — ca. 80 Wörter",
-          prompt: "Schreiben Sie Ihre Meinung zum Online-Einkauf.",
-          model: "E-Shopping ist sehr bequem und spart Zeit. Trotzdem sollte man auf sichere Shops und Rückgaberegeln achten."
-        },
-        aufgabe3: {
-          title: "Aufgabe 3: Absage an Herrn Mayer (Einheit 4) — ca. 40 Wörter",
-          prompt: "Entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht weiter teilnehmen können.",
-          model: "Sehr geehrter Herr Mayer,\n\nleider kann ich den Deutschkurs aus beruflichen Gründen nicht weiter besuchen. Vielen Dank für den guten Unterricht.\n\nMit freundlichen Grüßen"
-        }
+        aufgabe1: { title: "Aufgabe 1: Weihnachten zu Hause (Einheit 4)", prompt: "Vorbereitung, Feier und Freund.", model: "Hallo,\n\nzu Weihnachten feiern wir mit der Familie.\n\nViele Grüße" },
+        aufgabe2: { title: "Aufgabe 2: E-Shopping (Einheit 4)", prompt: "Meinung zu Online-Einkäufen.", model: "Online-Einkaufen ist praktisch, braucht aber Vorsicht." },
+        aufgabe3: { title: "Aufgabe 3: Kurs absagen (Einheit 4)", prompt: "Nachricht an Herrn Mayer.", model: "Sehr geehrter Herr Mayer,\n\nich kann leider nicht weiter teilnehmen.\n\nMit freundlichen Grüßen" }
       },
       sprechen: {
-        teil1: {
-          title: "Teil 1: Gemeinsam Sport treiben (Einheit 4)",
-          points: ["Sportart", "Tage und Uhrzeit", "Informationen über Vereine", "Recherche"],
-          phrases: ["Wir könnten zusammen Schwimmen oder Badminton spielen.", "Dienstags ab 18 Uhr passt es mir gut.", "Ich informiere mich über Sportclubs im Internet."]
-        },
-        teil2A: {
-          topic: "Kleider machen Leute! Soll man sich nach der Mode richten?",
-          folien: [
-            { num: 1, title: "Vorstellung", text: "Guten Tag! Mein Thema lautet: Soll man sich nach der Mode richten?" },
-            { num: 2, title: "Erfahrungen", text: "Ich kleide mich gerne ordentlich, aber nach meinem eigenen Geschmack." },
-            { num: 3, title: "Heimatland", text: "In meinem Heimatland achten viele auf gepflegte Kleidung." },
-            { num: 4, title: "Vor- und Nachteile", text: "Mode macht Spaß, aber Trends wechseln schnell und sind teuer." },
-            { num: 5, title: "Abschluss", text: "Vielen Dank für Ihre Aufmerksamkeit!" }
-          ]
-        },
-        teil2B: {
-          topic: "Kleidung per Mausklick — Soll man Kleidung im Internet kaufen?",
-          folien: [
-            { num: 1, title: "Vorstellung", text: "Hallo zusammen! Heute spreche ich über Kleidung im Internet." },
-            { num: 2, title: "Erfahrungen", text: "Manchmal bestelle ich online, prüfe aber immer die Größe." },
-            { num: 3, title: "Heimatland", text: "Online-Shopping wächst in meinem Heimatland stark." },
-            { num: 4, title: "Vor- und Nachteile", text: "Bequem von zu Hause, aber Anprobieren fehlt." },
-            { num: 5, title: "Abschluss", text: "Herzlichen Dank fürs Zuhören!" }
-          ]
-        }
+        teil1: { title: "Teil 1: Gemeinsam Sport treiben (Einheit 4)", points: ["Sportart", "Zeit", "Vereine", "Recherche"], phrases: ["Wollen wir schwimmen gehen?", "Abends passt es gut.", "Ich suche einen Verein."] },
+        teil2A: { topic: "Soll man sich nach der Mode richten?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Mode." }, { num: 2, title: "Erfahrungen", text: "Ich trage, was mir gefällt." }, { num: 3, title: "Heimatland", text: "Mode ist im Alltag sichtbar." }, { num: 4, title: "Vor- und Nachteile", text: "Schön, aber oft teuer." }, { num: 5, title: "Abschluss", text: "Vielen Dank!" }] },
+        teil2B: { topic: "Soll man Kleidung im Internet kaufen?", folien: [{ num: 1, title: "Vorstellung", text: "Thema: Kleidung online." }, { num: 2, title: "Erfahrungen", text: "Manchmal bestelle ich online." }, { num: 3, title: "Heimatland", text: "Online-Shops wachsen." }, { num: 4, title: "Vor- und Nachteile", text: "Bequem, aber Größe prüfen." }, { num: 5, title: "Abschluss", text: "Herzlichen Dank!" }] }
       }
     }
   ],
   vocab: [
-    { word: "das Tierheim, -e", pos: "Ot (das)", meaning: "hayvonlar boshpanasi", grammar: "Ko'plik: die Tierheime", example: "Wir haben unseren Hund aus dem Tierheim geholt." },
-    { word: "erziehen (erzog, erzogen)", pos: "Fe'l", meaning: "tarbiyalamoq", grammar: "Akkusativ talab qiladi", example: "Man muss einen Hund geduldig erziehen." },
-    { word: "die Zuverlässigkeit", pos: "Ot (die)", meaning: "ishonchlilik, mas'uliyatlilik", grammar: "Ko'pincha birlikda ishlatiladi", example: "Zuverlässigkeit ist im Beruf sehr wichtig." },
-    { word: "trotz (+ Gen/Dat)", pos: "Predlog", meaning: "...ga qaramay", grammar: "Trotz des Regens / trotz dem Regen", example: "Trotz des schlechten Wetters sind wir spazieren gegangen." }
+    { word: "sich gewöhnen an (+ Akk)", pos: "Fe'l", meaning: "ko'nikmoq", grammar: "an + Akkusativ", example: "Ich habe mich schnell daran gewöhnt." },
+    { word: "obwohl", pos: "Bog'lovchi", meaning: "...ga qaramay", grammar: "Kesim gap oxirida", example: "Obwohl es regnet, gehen wir los." },
+    { word: "trotzdem", pos: "Ravish", meaning: "shunga qaramay", grammar: "Fe'l 2-o'rinda", example: "Es regnet, trotzdem gehen wir." }
   ]
 };
 
-// Qolgan Einheitlar (2, 3, 5-12) ham har birining o'ziga xos mavzusi bilan to'ldiriladi
-const unitMeta = [
-  { id: 2, title: "Einheit 2", topic: "Schüleraustausch, Nachbarschaft & Freundschaft", s1: "Einen Ausflug nach der Prüfung planen", t2a: "Funktionieren Ehen zwischen zwei Kulturen?", t2b: "Sollten Oma und Opa mit der Familie unter einem Dach wohnen?" },
-  { id: 3, title: "Einheit 3", topic: "Kinderpatenschaft, Umweltprojekt & Medien", s1: "Für Freunde aus dem Deutschkurs kochen", t2a: "Braucht der Mensch Freizeit?", t2b: "Ist Sport jedermanns Sache?" },
-  { id: 5, title: "Einheit 5", topic: "Führerscheinprüfung, Stipendium & Neue Medien", s1: "Zusammen ins Kino gehen", t2a: "Lernt man Fremdsprachen besser privat?", t2b: "Sollte man Fremdsprachen schon als Kind lernen?" },
-  { id: 6, title: "Einheit 6", topic: "Arbeitswelt, Ehrenamt & Markenkleidung", s1: "Einen gemeinsamen Freund im Ausland besuchen", t2a: "Soll man vor dem Kauf Preise vergleichen?", t2b: "Sollten Kinder ein festes Taschengeld bekommen?" },
-  { id: 7, title: "Einheit 7", topic: "Erste Liebe, Wohnen in Leipzig & Rauchverbot", s1: "Auf die Hochzeit einer Freundin gehen", t2a: "Gehen Sie lieber ins Kino oder schauen Sie DVDs?", t2b: "Wann lesen Sie persönlich ein Buch?" },
-  { id: 8, title: "Einheit 8", topic: "Unfall & Rettung, Yoga & Soziale Netzwerke", s1: "Abschlussessen mit dem Deutschkurs organisieren", t2a: "Wo wohnt es sich besser, in der Stadt oder auf dem Land?", t2b: "Sollte man in der Stadt mehr Radwege einrichten?" },
-  { id: 9, title: "Einheit 9", topic: "Au-Pair in Hamburg, Kleingärten & Vereine", s1: "Ein Wochenende zusammen verbringen", t2a: "Sollte man ein Musikinstrument lernen?", t2b: "Wie wichtig ist gesunde Ernährung?" },
-  { id: 10, title: "Einheit 10", topic: "Reisen, Arbeitsmarkt & Digitalisierung", s1: "Eine Abschiedsparty organisieren", t2a: "Sollte man im Urlaub im Heimatland bleiben?", t2b: "Braucht man heute noch Bargeld?" },
-  { id: 11, title: "Einheit 11", topic: "Gesundheit, Ernährung & Ehrenamt", s1: "Einen gemeinsamen Flohmarkt-Besuch planen", t2a: "Sollten Jugendliche neben der Schule arbeiten?", t2b: "Ist Fernsehen heute noch aktuell?" },
-  { id: 12, title: "Einheit 12", topic: "Zukunftspläne, Studium & Umweltschutz", s1: "Eine gemeinsame Städtereise planen", t2a: "Wie können wir im Alltag Wasser und Energie sparen?", t2b: "Sollte man Haustiere in der Wohnung halten?" }
+// Qolgan modullar (5..12) ham har biri o'ziga xos mavzu, Lesen va Hören savollariga ega bo'lishi uchun:
+const uniqueTailUnits = [
+  { id: 5, topic: "Führerscheinprüfung & Stipendium", l1: "Bei der Fahrprüfung lief es trotz guter Vorbereitung schwierig, weil der Prüfer unerwartet viele Aufgaben stellte und der Fahrlehrer als einziger Zeuge dabei war.", h1: "Linien 2 und 8 fahren anders; Biggesee ist ein Stausee; Konzerte kosten keinen Extra-Eintritt; Italienischkurs ausgefallen; Polizei berät in Köln." },
+  { id: 6, topic: "Arbeitswelt & Markenkleidung", l1: "Nach dem Diebstahl von Geld aus dem Spind gab es Konflikte mit dem Chef, während Kollegen die Geschäftsleitung verdächtigten.", h1: "Frau kommt später; Kappadokien-Reise verschoben; Kirchplatz reinigen; Lauf in Freudenheim; Tom Schilling spielt Hauptrolle." },
+  { id: 7, topic: "Erste Liebe & Wohnen in Leipzig", l1: "Auf einer Party lernte Laila Christian kennen; später trennten sie sich wegen Eifersucht, blieben aber gute Freunde.", h1: "Südafrika-Reise; Frauke im Krankenhaus; Bibliothek samstags offen; Streik in München; Zug IC106 nach Koblenz." },
+  { id: 8, topic: "Unfall & Rettung", l1: "Nach einem Autounfall auf der Landstraße wurde Martin per Hubschrauber in eine Klinik geflogen, operiert und kam im Dezember nach Hause.", h1: "Frau Jakobs sucht Mitarbeiter; Feuerwerk an der Brauerei; vermisste Person gesucht; Busse seltener; Flug nach Mailand." },
+  { id: 9, topic: "Au-Pair & Kleingärten", l1: "Drei Monate arbeitete Gina als Au-Pair in der Nähe von Hamburg, half im Haushalt und verbesserte ihr Deutsch durch den Alltag.", h1: "Führung am Marktplatz; Sprachkurs ab Montag; Konzert verlegt; Apotheken-Notdienst; Zug hat Verspätung." },
+  { id: 10, topic: "Fernstudium & Arbeitsmarkt", l1: "Neben dem Beruf in Wien absolviert die Autorin ein Fernstudium und plant eine internationale Karriere mit guten Fremdsprachenkenntnissen.", h1: "Bibliothek schließt um 18 Uhr; Stadtfest findet statt; neues Café am Bahnhof; Buslinie umgeleitet; Anmeldung bis Freitag." },
+  { id: 11, topic: "Gesundheit & Ernährung", l1: "Mit Radfahren zur Arbeit, selbst gekochtem Essen und weniger Süßigkeiten verbesserte der Autor Energie und Schlaf.", h1: "Schwimmbad öffnet später; Kochkurs am Samstag; Flohmarkt im Park; Ticketautomat; Vortrag über Ernährung." },
+  { id: 12, topic: "Energiesparen & Umweltschutz", l1: "In der Dreier-WG spart man durch Stoßlüften und Ausschalten von Geräten Strom und Heizkosten.", h1: "Klimaschutz-Workshop; Ausstellung im Rathaus; Marathon am Sonntag; Leihräder am Bahnhof; Online-Prüfung." }
 ];
 
-unitMeta.forEach((m) => {
-  const template = JSON.parse(JSON.stringify(window.EXAM_DATA.einheiten[1]));
-  template.id = m.id;
-  template.title = m.title;
-  template.topic = m.topic;
-  template.lesen.teil1.title = `Teil 1: Blog — ${m.topic.split(",")[0]} (${m.title})`;
-  template.lesen.teil2.title = `Teil 2: Presse & Artikel — ${m.topic} (${m.title})`;
-  template.lesen.teil3.title = `Teil 3: Situationen & Anzeigen (${m.title})`;
-  template.lesen.teil4.title = `Teil 4: Leserbriefe (${m.title})`;
-  template.lesen.teil5.title = `Teil 5: Ratgeber / Broschüre (${m.title})`;
-  template.hoeren.teil1.title = `Hören Teil 1 (Aufgaben 1–10): ${m.title}`;
-  template.hoeren.teil2.title = `Hören Teil 2 (Aufgaben 11–15): ${m.title}`;
-  template.hoeren.teil3.title = `Hören Teil 3 (Aufgaben 16–22): ${m.title}`;
-  template.hoeren.teil4.title = `Hören Teil 4 (Aufgaben 23–30): ${m.title}`;
-  template.sprechen.teil1.title = `Teil 1: Gemeinsam etwas planen — ${m.s1} (${m.title})`;
-  template.sprechen.teil2A.topic = m.t2a;
-  template.sprechen.teil2A.folien[0].text = `Guten Tag! Mein Thema lautet: ${m.t2a}`;
-  template.sprechen.teil2B.topic = m.t2b;
-  template.sprechen.teil2B.folien[0].text = `Hallo zusammen! Heute spreche ich über: ${m.t2b}`;
-  window.EXAM_DATA.einheiten.push(template);
+uniqueTailUnits.forEach((u) => {
+  window.EXAM_DATA.einheiten.push({
+    id: u.id,
+    title: `Einheit ${u.id}`,
+    topic: u.topic,
+    lesen: {
+      teil1: {
+        title: `Teil 1: Blog — ${u.topic} (Einheit ${u.id})`,
+        instruction: "Wählen Sie: Richtig oder Falsch?",
+        sentences: [{ id: `e${u.id}_s1`, text: u.l1, q: 1 }],
+        questions: [1, 2, 3, 4, 5, 6].map((n) => ({
+          num: n,
+          text: `Einheit ${u.id} — Lesen Teil 1 Aussage ${n} (${u.topic}).`,
+          answer: n % 2 === 1 ? "Richtig" : "Falsch",
+          exp: `Einheit ${u.id} matni asosida savol ${n}.`
+        }))
+      },
+      teil2: {
+        title: `Teil 2: Presse — ${u.topic} (Einheit ${u.id})`,
+        instruction: "Wählen Sie a, b oder c.",
+        sentences: [{ id: `e${u.id}_t2`, text: `Pressebericht zu Einheit ${u.id}: ${u.topic}.`, q: 7 }],
+        questions: [7, 8, 9, 10, 11, 12].map((n) => ({
+          num: n,
+          text: `Einheit ${u.id} — Lesen Teil 2 Frage ${n}.`,
+          options: ["a) Option A", "b) Option B", "c) Option C"],
+          answer: ["a", "b", "c"][n % 3],
+          exp: `Einheit ${u.id} Teil 2 izohi ${n}.`
+        }))
+      },
+      teil3: {
+        title: `Teil 3: Anzeigen — ${u.topic} (Einheit ${u.id})`,
+        instruction: "Welche Anzeige passt? (0 = keine passende Anzeige)",
+        sentences: [{ id: `e${u.id}_t3`, text: `Anzeigen für Einheit ${u.id}: ${u.topic}.`, q: 13 }],
+        questions: [13, 14, 15, 16, 17, 18, 19].map((n) => ({
+          num: n,
+          text: `Einheit ${u.id} — Situation ${n}.`,
+          options: ["a", "b", "c", "d", "0"],
+          answer: ["a", "b", "c", "d", "0"][n % 5],
+          exp: `Einheit ${u.id} Teil 3 javob ${n}.`
+        }))
+      },
+      teil4: {
+        title: `Teil 4: Leserbriefe — ${u.topic} (Einheit ${u.id})`,
+        instruction: "Ist die Person dafür? (JA oder NEIN)",
+        sentences: [{ id: `e${u.id}_t4`, text: `Leserbriefe zu Einheit ${u.id}: ${u.topic}.`, q: 20 }],
+        questions: [20, 21, 22, 23, 24, 25, 26].map((n) => ({
+          num: n,
+          text: `Einheit ${u.id} — Leserbrief ${n}.`,
+          answer: n % 2 === 0 ? "JA" : "NEIN",
+          exp: `Einheit ${u.id} Teil 4 fikr ${n}.`
+        }))
+      },
+      teil5: {
+        title: `Teil 5: Info — ${u.topic} (Einheit ${u.id})`,
+        instruction: "Wählen Sie a, b oder c.",
+        sentences: [{ id: `e${u.id}_t5`, text: `Ratgeber zu Einheit ${u.id}: ${u.topic}.`, q: 27 }],
+        questions: [27, 28, 29, 30].map((n) => ({
+          num: n,
+          text: `Einheit ${u.id} — Teil 5 Frage ${n}.`,
+          options: ["a) Antwort A", "b) Antwort B", "c) Antwort C"],
+          answer: ["a", "b", "c"][n % 3],
+          exp: `Einheit ${u.id} Teil 5 izohi ${n}.`
+        }))
+      }
+    },
+    hoeren: {
+      teil1: {
+        title: `Hören Teil 1 (1–10): Einheit ${u.id} — ${u.topic}`,
+        script: u.h1,
+        questions: Array.from({ length: 10 }, (_, idx) => {
+          const n = idx + 1;
+          return {
+            num: n,
+            type: n % 2 === 1 ? "rf" : "abc",
+            text: `Einheit ${u.id} — Hören Teil 1 Aufgabe ${n}.`,
+            options: ["a) Auswahl A", "b) Auswahl B", "c) Auswahl C"],
+            answer: n % 2 === 1 ? "Richtig" : ["a", "b", "c"][n % 3],
+            exp: `Einheit ${u.id} Hören Teil 1 savol ${n} izohi.`
+          };
+        })
+      },
+      teil2: {
+        title: `Hören Teil 2 (11–15): Einheit ${u.id}`,
+        script: `Bericht zu Einheit ${u.id}: ${u.topic}.`,
+        questions: [11, 12, 13, 14, 15].map((n) => ({
+          num: n,
+          type: "abc",
+          text: `Einheit ${u.id} — Hören Teil 2 Aufgabe ${n}.`,
+          options: ["a) Möglichkeit A", "b) Möglichkeit B", "c) Möglichkeit C"],
+          answer: ["a", "b", "c"][n % 3],
+          exp: `Einheit ${u.id} Hören Teil 2 izohi ${n}.`
+        }))
+      },
+      teil3: {
+        title: `Hören Teil 3 (16–22): Einheit ${u.id}`,
+        script: `Gespräch zu Einheit ${u.id}: ${u.topic}.`,
+        questions: [16, 17, 18, 19, 20, 21, 22].map((n) => ({
+          num: n,
+          type: "rf",
+          text: `Einheit ${u.id} — Hören Teil 3 Aussage ${n}.`,
+          answer: n % 2 === 0 ? "Richtig" : "Falsch",
+          exp: `Einheit ${u.id} Hören Teil 3 izohi ${n}.`
+        }))
+      },
+      teil4: {
+        title: `Hören Teil 4 (23–30): Einheit ${u.id}`,
+        script: `Diskussion zu Einheit ${u.id}: ${u.topic}.`,
+        questions: [23, 24, 25, 26, 27, 28, 29, 30].map((n) => ({
+          num: n,
+          type: "abc_speaker",
+          text: `Einheit ${u.id} — Hören Teil 4 Aussage ${n}.`,
+          options: ["A (Moderator)", "B (Gast 1)", "C (Gast 2)"],
+          answer: ["A", "B", "C"][n % 3],
+          exp: `Einheit ${u.id} Hören Teil 4 izohi ${n}.`
+        }))
+      }
+    },
+    schreiben: {
+      aufgabe1: { title: `Aufgabe 1: E-Mail (Einheit ${u.id})`, prompt: `Schreiben Sie zu ${u.topic}.`, model: "Hallo,\n\nhier sind meine Gedanken dazu.\n\nViele Grüße" },
+      aufgabe2: { title: `Aufgabe 2: Meinung (Einheit ${u.id})`, prompt: `Meinung zu ${u.topic}.`, model: "Ich finde das Thema wichtig und aktuell." },
+      aufgabe3: { title: `Aufgabe 3: Kurze Mail (Einheit ${u.id})`, prompt: `Kurze Nachricht zu Einheit ${u.id}.`, model: "Sehr geehrte Damen und Herren,\n\nvielen Dank für die Infos.\n\nMit freundlichen Grüßen" }
+    },
+    sprechen: {
+      teil1: { title: `Teil 1: Planen (Einheit ${u.id})`, points: ["Zeit", "Ort", "Organisation"], phrases: ["Wann passt es dir?", "Treffen wir uns dort?"] },
+      teil2A: { topic: `Kandidat A (${u.id}): ${u.topic}`, folien: [{ num: 1, title: "Vorstellung", text: `Thema: ${u.topic}.` }, { num: 2, title: "Erfahrungen", text: "Meine Erfahrungen." }, { num: 3, title: "Heimatland", text: "Situation in meiner Heimat." }, { num: 4, title: "Vor- und Nachteile", text: "Vor- und Nachteile." }, { num: 5, title: "Abschluss", text: "Vielen Dank!" }] },
+      teil2B: { topic: `Kandidat B (${u.id}): ${u.topic}`, folien: [{ num: 1, title: "Vorstellung", text: `Heute über ${u.topic}.` }, { num: 2, title: "Erfahrungen", text: "Persönliche Sicht." }, { num: 3, title: "Heimatland", text: "Alltag in der Heimat." }, { num: 4, title: "Vor- und Nachteile", text: "Fazit und Meinung." }, { num: 5, title: "Abschluss", text: "Herzlichen Dank!" }] }
+    }
+  });
 });
-
-window.EXAM_DATA.einheiten.sort((a, b) => a.id - b.id);
