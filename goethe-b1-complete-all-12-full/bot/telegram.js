@@ -1,7 +1,7 @@
 const { Bot, InlineKeyboard } = require('grammy');
 
 function initTelegramBot(botToken, webappUrl) {
-  if (!botToken || botToken.includes('SIZNING_BOT_TOKENINGIZ')) {
+  if (!botToken || botToken.includes('8816906357:AAEOuj-k8t5pdk68RpWP2hKBJeAy9sq0AkE')) {
     console.log('BOT_TOKEN kiritilmagan. Server faqat Web App rejimida ishlaydi.');
     return null;
   }
